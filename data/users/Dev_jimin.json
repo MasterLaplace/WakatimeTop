@@ -1,7 +1,7 @@
 {
-    "total_time": "1,075 hrs 7 mins",
-    "updated": false,
-    "elo": 1068,
+    "total_time": "1,080 hrs 35 mins",
+    "updated": true,
+    "elo": 1073,
     "languages": [
         {
             "language": "Bash",
@@ -33,7 +33,7 @@
         },
         {
             "language": "JSON",
-            "time": "27 hrs 6 mins"
+            "time": "27 hrs 25 mins"
         },
         {
             "language": "Java",
@@ -45,19 +45,19 @@
         },
         {
             "language": "Markdown",
-            "time": "94 hrs 15 mins"
+            "time": "94 hrs 22 mins"
         },
         {
             "language": "Prisma",
-            "time": "16 hrs 43 mins"
+            "time": "17 hrs 49 mins"
         },
         {
             "language": "Python",
-            "time": "454 hrs 13 mins"
+            "time": "454 hrs 22 mins"
         },
         {
             "language": "SQL",
-            "time": "7 hrs 6 mins"
+            "time": "7 hrs 9 mins"
         },
         {
             "language": "Swift",
@@ -69,7 +69,7 @@
         },
         {
             "language": "TypeScript",
-            "time": "191 hrs 56 mins"
+            "time": "195 hrs 40 mins"
         },
         {
             "language": "XML",

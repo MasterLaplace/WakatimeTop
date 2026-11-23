@@ -1,27 +1,39 @@
 {
-    "total_time": "60 hrs 30 mins",
+    "total_time": "48 hrs 46 mins",
     "updated": true,
     "elo": 70,
     "languages": [
         {
-            "language": "Go",
-            "time": "12 hrs 21 mins"
+            "language": "Markdown",
+            "time": "5 hrs"
         },
         {
-            "language": "Markdown",
-            "time": "21 hrs 13 mins"
+            "language": "PowerShell",
+            "time": "2 hrs 35 mins"
         },
         {
             "language": "Python",
-            "time": "5 hrs 38 mins"
+            "time": "7 hrs 17 mins"
+        },
+        {
+            "language": "Rust",
+            "time": "9 hrs 51 mins"
         },
         {
             "language": "Svelte",
-            "time": "13 hrs 36 mins"
+            "time": "4 hrs 13 mins"
+        },
+        {
+            "language": "Terraform",
+            "time": "4 hrs 54 mins"
         },
         {
             "language": "TypeScript",
-            "time": "7 hrs 42 mins"
+            "time": "6 hrs 34 mins"
+        },
+        {
+            "language": "YAML",
+            "time": "8 hrs 22 mins"
         }
     ]
 }

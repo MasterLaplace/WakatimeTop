@@ -1,11 +1,15 @@
 {
-    "total_time": "5 hrs 26 mins",
-    "updated": false,
-    "elo": 140,
+    "total_time": "8 hrs 11 mins",
+    "updated": true,
+    "elo": 143,
     "languages": [
         {
             "language": "Jupyter",
             "time": "5 hrs 26 mins"
+        },
+        {
+            "language": "Vue",
+            "time": "2 hrs 45 mins"
         }
     ]
 }

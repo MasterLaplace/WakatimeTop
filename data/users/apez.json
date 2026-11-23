@@ -1,23 +1,23 @@
 {
-    "total_time": "52 hrs 12 mins",
+    "total_time": "38 hrs 24 mins",
     "updated": true,
     "elo": 119,
     "languages": [
         {
             "language": "Markdown",
-            "time": "10 hrs 26 mins"
+            "time": "13 hrs 59 mins"
+        },
+        {
+            "language": "Objective-C",
+            "time": "4 hrs 55 mins"
         },
         {
             "language": "Python",
-            "time": "27 hrs 54 mins"
+            "time": "15 hrs 5 mins"
         },
         {
             "language": "SQL",
-            "time": "10 hrs 38 mins"
-        },
-        {
-            "language": "TypeScript",
-            "time": "3 hrs 14 mins"
+            "time": "4 hrs 25 mins"
         }
     ]
 }

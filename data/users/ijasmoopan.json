@@ -1,11 +1,19 @@
 {
-    "total_time": "19 hrs 1 mins",
+    "total_time": "48 hrs 6 mins",
     "updated": true,
-    "elo": 260,
+    "elo": 289,
     "languages": [
         {
+            "language": "Bash",
+            "time": "2 hrs 39 mins"
+        },
+        {
+            "language": "Dart",
+            "time": "27 hrs 59 mins"
+        },
+        {
             "language": "TypeScript",
-            "time": "19 hrs 1 min"
+            "time": "17 hrs 28 mins"
         }
     ]
 }

@@ -1,8 +1,16 @@
 {
-    "total_time": "5 hrs 13 mins",
+    "total_time": "16 hrs 20 mins",
     "updated": true,
-    "elo": 116,
+    "elo": 127,
     "languages": [
+        {
+            "language": "Go",
+            "time": "5 hrs 24 mins"
+        },
+        {
+            "language": "Markdown",
+            "time": "5 hrs 43 mins"
+        },
         {
             "language": "Vue.js",
             "time": "5 hrs 13 mins"

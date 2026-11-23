@@ -1,71 +1,75 @@
 {
-    "total_time": "4,358 hrs 48 mins",
+    "total_time": "4,626 hrs 36 mins",
     "updated": true,
-    "elo": 4331,
+    "elo": 4599,
     "languages": [
         {
             "language": "Bash",
-            "time": "22 hrs 37 mins"
+            "time": "31 hrs 34 mins"
         },
         {
             "language": "CSS",
-            "time": "28 hrs 42 mins"
+            "time": "32 hrs 26 mins"
         },
         {
             "language": "Git Config",
-            "time": "4 hrs 55 mins"
+            "time": "5 hrs 26 mins"
         },
         {
             "language": "Groovy",
-            "time": "36 hrs 4 mins"
+            "time": "36 hrs 3 mins"
         },
         {
             "language": "HTML",
-            "time": "26 hrs 54 mins"
+            "time": "36 hrs 50 mins"
         },
         {
             "language": "JSON",
-            "time": "122 hrs 2 mins"
+            "time": "128 hrs 9 mins"
         },
         {
             "language": "Java Properties",
-            "time": "4 hrs 34 mins"
+            "time": "4 hrs 28 mins"
         },
         {
             "language": "JavaScript",
-            "time": "980 hrs 16 mins"
+            "time": "1,016 hrs 36 mins"
         },
         {
             "language": "Markdown",
-            "time": "87 hrs 1 min"
+            "time": "133 hrs 25 mins"
         },
         {
-            "language": "Prisma",
-            "time": "17 hrs 45 mins"
-        },
-        {
-            "language": "Python",
-            "time": "71 hrs 59 mins"
-        },
-        {
-            "language": "SQL",
-            "time": "7 hrs 35 mins"
-        },
-        {
-            "language": "TSConfig",
+            "language": "PowerShell",
             "time": "3 hrs 2 mins"
         },
         {
+            "language": "Prisma",
+            "time": "17 hrs 46 mins"
+        },
+        {
+            "language": "Python",
+            "time": "87 hrs 15 mins"
+        },
+        {
+            "language": "SQL",
+            "time": "7 hrs 53 mins"
+        },
+        {
+            "language": "TSConfig",
+            "time": "4 hrs 50 mins"
+        },
+        {
             "language": "Text",
-            "time": "5 hrs 41 mins"
+            "time": "6 hrs 56 mins"
         },
         {
             "language": "TypeScript",
-            "time": "2,935 hrs 38 mins"
+            "time": "3,069 hrs 55 mins"
         },
         {
             "language": "XML",
-            "time": "4 hrs 3 mins"
+            "time": "4 hrs 2 mins"
         }
     ]
 }

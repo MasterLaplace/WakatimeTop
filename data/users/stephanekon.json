@@ -1,7 +1,7 @@
 {
-    "total_time": "20 hrs 12 mins",
+    "total_time": "27 hrs 7 mins",
     "updated": true,
-    "elo": 208,
+    "elo": 215,
     "languages": [
         {
             "language": "Astro",
@@ -9,15 +9,19 @@
         },
         {
             "language": "Dart",
-            "time": "5 hrs 12 mins"
+            "time": "6 hrs 30 mins"
         },
         {
             "language": "Markdown",
-            "time": "2 hrs 47 mins"
+            "time": "5 hrs 43 mins"
+        },
+        {
+            "language": "Python",
+            "time": "4 hrs 2 mins"
         },
         {
             "language": "TypeScript",
-            "time": "6 hrs 6 mins"
+            "time": "4 hrs 45 mins"
         }
     ]
 }

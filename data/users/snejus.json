@@ -1,15 +1,15 @@
 {
-    "total_time": "6,758 hrs 4 mins",
+    "total_time": "6,825 hrs 35 mins",
     "updated": true,
-    "elo": 6759,
+    "elo": 6826,
     "languages": [
         {
             "language": "Bash",
-            "time": "35 hrs 53 mins"
+            "time": "36 hrs 37 mins"
         },
         {
             "language": "C",
-            "time": "12 hrs 24 mins"
+            "time": "12 hrs 43 mins"
         },
         {
             "language": "CSV",
@@ -29,15 +29,15 @@
         },
         {
             "language": "INI",
-            "time": "51 hrs 56 mins"
+            "time": "52 hrs 5 mins"
         },
         {
             "language": "JSON",
-            "time": "24 hrs 34 mins"
+            "time": "24 hrs 54 mins"
         },
         {
             "language": "Lua",
-            "time": "188 hrs 30 mins"
+            "time": "192 hrs"
         },
         {
             "language": "Makefile",
@@ -45,11 +45,11 @@
         },
         {
             "language": "Markdown",
-            "time": "148 hrs 33 mins"
+            "time": "159 hrs 58 mins"
         },
         {
             "language": "Python",
-            "time": "4,726 hrs 11 mins"
+            "time": "4,766 hrs 15 mins"
         },
         {
             "language": "SQL",
@@ -57,7 +57,7 @@
         },
         {
             "language": "TOML",
-            "time": "153 hrs"
+            "time": "153 hrs 52 mins"
         },
         {
             "language": "TeX",
@@ -65,7 +65,7 @@
         },
         {
             "language": "Text",
-            "time": "42 hrs 32 mins"
+            "time": "43 hrs 3 mins"
         },
         {
             "language": "Vim Script",
@@ -73,15 +73,15 @@
         },
         {
             "language": "YAML",
-            "time": "295 hrs 4 mins"
+            "time": "297 hrs 29 mins"
         },
         {
             "language": "cfg",
-            "time": "30 hrs 16 mins"
+            "time": "31 hrs 2 mins"
         },
         {
             "language": "conf",
-            "time": "15 hrs 15 mins"
+            "time": "15 hrs 19 mins"
         },
         {
             "language": "confini",
@@ -93,7 +93,7 @@
         },
         {
             "language": "gitrebase",
-            "time": "86 hrs 44 mins"
+            "time": "86 hrs 58 mins"
         },
         {
             "language": "gotpl",
@@ -105,19 +105,19 @@
         },
         {
             "language": "reStructuredText",
-            "time": "97 hrs 7 mins"
+            "time": "97 hrs 43 mins"
         },
         {
             "language": "sh",
-            "time": "46 hrs 13 mins"
+            "time": "46 hrs 20 mins"
         },
         {
             "language": "systemd",
-            "time": "3 hrs 41 mins"
+            "time": "3 hrs 48 mins"
         },
         {
             "language": "zsh",
-            "time": "634 hrs 9 mins"
+            "time": "639 hrs 27 mins"
         }
     ]
 }

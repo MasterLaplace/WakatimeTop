@@ -1,15 +1,11 @@
 {
-    "total_time": "7 hrs 18 mins",
-    "updated": false,
+    "total_time": "4 hrs 20 mins",
+    "updated": true,
     "elo": 74,
     "languages": [
         {
-            "language": "Docker",
-            "time": "3 hrs 31 mins"
-        },
-        {
-            "language": "YAML",
-            "time": "3 hrs 47 mins"
+            "language": "Rust",
+            "time": "4 hrs 20 mins"
         }
     ]
 }

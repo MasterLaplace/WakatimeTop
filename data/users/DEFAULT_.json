@@ -1,79 +1,87 @@
 {
-    "total_time": "1,282 hrs 53 mins",
+    "total_time": "1,587 hrs 38 mins",
     "updated": true,
-    "elo": 1283,
+    "elo": 1588,
     "languages": [
         {
             "language": "Bash",
-            "time": "32 hrs 15 mins"
+            "time": "41 hrs 50 mins"
         },
         {
             "language": "C",
-            "time": "55 hrs 40 mins"
+            "time": "26 hrs 50 mins"
         },
         {
             "language": "C++",
-            "time": "31 hrs 43 mins"
+            "time": "14 hrs 31 mins"
+        },
+        {
+            "language": "CSV",
+            "time": "4 hrs 26 mins"
+        },
+        {
+            "language": "Diff",
+            "time": "3 hrs 26 mins"
         },
         {
             "language": "Docker",
-            "time": "4 hrs 24 mins"
+            "time": "4 hrs 37 mins"
         },
         {
             "language": "Go",
-            "time": "28 hrs 6 mins"
+            "time": "37 hrs 26 mins"
         },
         {
             "language": "Image (png)",
-            "time": "2 hrs 38 mins"
+            "time": "3 hrs 29 mins"
         },
         {
             "language": "JSON",
-            "time": "22 hrs 11 mins"
+            "time": "78 hrs 56 mins"
         },
         {
             "language": "Java",
-            "time": "3 hrs 25 mins"
+            "time": "3 hrs 30 mins"
         },
         {
             "language": "Makefile",
-            "time": "17 hrs 53 mins"
+            "time": "17 hrs"
         },
         {
             "language": "Markdown",
-            "time": "179 hrs 59 mins"
+            "time": "275 hrs 17 mins"
         },
         {
             "language": "Python",
-            "time": "253 hrs 42 mins"
+            "time": "381 hrs 55 mins"
         },
         {
             "language": "Rust",
-            "time": "516 hrs 17 mins"
+            "time": "521 hrs 4 mins"
         },
         {
             "language": "Swift",
-            "time": "19 hrs 56 mins"
+            "time": "20 hrs 48 mins"
         },
         {
             "language": "TOML",
-            "time": "21 hrs 34 mins"
+            "time": "26 hrs 20 mins"
         },
         {
             "language": "TeX",
-            "time": "31 hrs 30 mins"
+            "time": "65 hrs 3 mins"
         },
         {
-            "language": "Vue",
-            "time": "2 hrs 30 mins"
+            "language": "Text",
+            "time": "2 hrs 40 mins"
         },
         {
             "language": "YAML",
-            "time": "55 hrs 6 mins"
+            "time": "54 hrs 28 mins"
         },
         {
             "language": "reStructuredText",
-            "time": "4 hrs 4 mins"
+            "time": "4 hrs 2 mins"
         }
     ]
 }

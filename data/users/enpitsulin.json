@@ -1,11 +1,27 @@
 {
-    "total_time": "20 hrs 40 mins",
+    "total_time": "69 hrs 36 mins",
     "updated": true,
-    "elo": 229,
+    "elo": 278,
     "languages": [
         {
+            "language": "Godot Resource",
+            "time": "3 hrs 12 mins"
+        },
+        {
+            "language": "JSON",
+            "time": "4 hrs 1 min"
+        },
+        {
+            "language": "Java",
+            "time": "3 hrs 4 mins"
+        },
+        {
+            "language": "JavaScript",
+            "time": "7 hrs 23 mins"
+        },
+        {
             "language": "Markdown",
-            "time": "5 hrs 45 mins"
+            "time": "9 hrs 52 mins"
         },
         {
             "language": "QML",
@@ -13,7 +29,7 @@
         },
         {
             "language": "TypeScript",
-            "time": "12 hrs 22 mins"
+            "time": "39 hrs 31 mins"
         }
     ]
 }

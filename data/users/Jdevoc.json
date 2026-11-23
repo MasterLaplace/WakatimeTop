@@ -1,15 +1,15 @@
 {
-    "total_time": "2,167 hrs 16 mins",
+    "total_time": "2,195 hrs 31 mins",
     "updated": true,
-    "elo": 2234,
+    "elo": 2262,
     "languages": [
         {
             "language": "Bash",
-            "time": "299 hrs 31 mins"
+            "time": "313 hrs 9 mins"
         },
         {
             "language": "C",
-            "time": "19 hrs 17 mins"
+            "time": "19 hrs 25 mins"
         },
         {
             "language": "C++",
@@ -25,11 +25,11 @@
         },
         {
             "language": "Groovy",
-            "time": "26 hrs 34 mins"
+            "time": "27 hrs 18 mins"
         },
         {
             "language": "HTML",
-            "time": "40 hrs 3 mins"
+            "time": "40 hrs 4 mins"
         },
         {
             "language": "JSON",
@@ -37,15 +37,15 @@
         },
         {
             "language": "Java",
-            "time": "48 hrs 5 mins"
+            "time": "49 hrs 13 mins"
         },
         {
             "language": "JavaScript",
-            "time": "76 hrs 31 mins"
+            "time": "76 hrs 36 mins"
         },
         {
             "language": "Kotlin",
-            "time": "751 hrs 54 mins"
+            "time": "753 hrs 51 mins"
         },
         {
             "language": "Makefile",
@@ -53,7 +53,7 @@
         },
         {
             "language": "Markdown",
-            "time": "41 hrs 36 mins"
+            "time": "42 hrs 7 mins"
         },
         {
             "language": "Objective-C",
@@ -65,11 +65,15 @@
         },
         {
             "language": "Python",
-            "time": "374 hrs 51 mins"
+            "time": "380 hrs 17 mins"
+        },
+        {
+            "language": "Rust",
+            "time": "3 hrs 53 mins"
         },
         {
             "language": "Text",
-            "time": "78 hrs 26 mins"
+            "time": "78 hrs 54 mins"
         },
         {
             "language": "Vim Script",
@@ -81,7 +85,7 @@
         },
         {
             "language": "YAML",
-            "time": "131 hrs 16 mins"
+            "time": "131 hrs 32 mins"
         },
         {
             "language": "conf",

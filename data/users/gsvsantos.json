@@ -1,23 +1,23 @@
 {
-    "total_time": "398 hrs 35 mins",
+    "total_time": "308 hrs 24 mins",
     "updated": true,
     "elo": 1188,
     "languages": [
         {
             "language": "Binary",
-            "time": "25 hrs 3 mins"
+            "time": "22 hrs 42 mins"
         },
         {
             "language": "C#",
-            "time": "183 hrs 26 mins"
+            "time": "146 hrs 33 mins"
         },
         {
             "language": "HTML",
-            "time": "37 hrs 38 mins"
+            "time": "28 hrs 6 mins"
         },
         {
             "language": "JSON",
-            "time": "14 hrs 51 mins"
+            "time": "12 hrs 26 mins"
         },
         {
             "language": "Java",
@@ -25,7 +25,7 @@
         },
         {
             "language": "SCSS",
-            "time": "18 hrs 38 mins"
+            "time": "14 hrs"
         },
         {
             "language": "SQL",
@@ -33,15 +33,11 @@
         },
         {
             "language": "TypeScript",
-            "time": "89 hrs 27 mins"
-        },
-        {
-            "language": "XML",
-            "time": "3 hrs 29 mins"
+            "time": "58 hrs 40 mins"
         },
         {
             "language": "YAML",
-            "time": "3 hrs 30 mins"
+            "time": "3 hrs 24 mins"
         }
     ]
 }

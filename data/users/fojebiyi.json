@@ -1,15 +1,23 @@
 {
-    "total_time": "83 hrs",
+    "total_time": "60 hrs 20 mins",
     "updated": true,
     "elo": 109,
     "languages": [
         {
             "language": "Bash",
-            "time": "6 hrs 59 mins"
+            "time": "4 hrs 4 mins"
+        },
+        {
+            "language": "Go",
+            "time": "2 hrs 39 mins"
         },
         {
             "language": "JSON",
-            "time": "2 hrs 33 mins"
+            "time": "3 hrs 11 mins"
+        },
+        {
+            "language": "JavaScript",
+            "time": "4 hrs 27 mins"
         },
         {
             "language": "MDX",
@@ -17,15 +25,19 @@
         },
         {
             "language": "Markdown",
-            "time": "10 hrs 32 mins"
+            "time": "7 hrs 29 mins"
         },
         {
             "language": "Python",
-            "time": "11 hrs 48 mins"
+            "time": "6 hrs 23 mins"
+        },
+        {
+            "language": "Text",
+            "time": "2 hrs 48 mins"
         },
         {
             "language": "TypeScript",
-            "time": "45 hrs 4 mins"
+            "time": "23 hrs 15 mins"
         }
     ]
 }

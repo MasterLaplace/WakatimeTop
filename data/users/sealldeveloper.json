@@ -1,7 +1,7 @@
 {
-    "total_time": "1,446 hrs 23 mins",
+    "total_time": "1,459 hrs 43 mins",
     "updated": true,
-    "elo": 1447,
+    "elo": 1460,
     "languages": [
         {
             "language": "Astro",
@@ -29,7 +29,7 @@
         },
         {
             "language": "Data/Config",
-            "time": "68 hrs 57 mins"
+            "time": "69 hrs 12 mins"
         },
         {
             "language": "Docker",
@@ -48,6 +48,10 @@
             "time": "2 hrs 53 mins"
         },
         {
+            "language": "Image (png)",
+            "time": "2 hrs 31 mins"
+        },
+        {
             "language": "Java",
             "time": "20 hrs 10 mins"
         },
@@ -61,7 +65,7 @@
         },
         {
             "language": "Markdown",
-            "time": "360 hrs 10 mins"
+            "time": "362 hrs 7 mins"
         },
         {
             "language": "Nix",
@@ -77,11 +81,11 @@
         },
         {
             "language": "PowerShell",
-            "time": "8 hrs 5 mins"
+            "time": "8 hrs 50 mins"
         },
         {
             "language": "Python",
-            "time": "583 hrs 6 mins"
+            "time": "584 hrs 15 mins"
         },
         {
             "language": "RGBDS Assembly",
@@ -101,7 +105,7 @@
         },
         {
             "language": "TeX",
-            "time": "5 hrs"
+            "time": "5 hrs 3 mins"
         },
         {
             "language": "Text",
@@ -110,6 +114,10 @@
         {
             "language": "TypeScript",
             "time": "14 hrs 28 mins"
+        },
+        {
+            "language": "Typst",
+            "time": "6 hrs 40 mins"
         }
     ]
 }

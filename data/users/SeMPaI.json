@@ -1,11 +1,15 @@
 {
-    "total_time": "3,062 hrs 48 mins",
+    "total_time": "3,142 hrs 21 mins",
     "updated": true,
-    "elo": 3063,
+    "elo": 3143,
     "languages": [
         {
             "language": "Bash",
-            "time": "11 hrs 29 mins"
+            "time": "12 hrs 46 mins"
+        },
+        {
+            "language": "Batchfile",
+            "time": "2 hrs 35 mins"
         },
         {
             "language": "C#",
@@ -13,19 +17,19 @@
         },
         {
             "language": "CSS",
-            "time": "80 hrs 29 mins"
+            "time": "81 hrs 28 mins"
         },
         {
             "language": "HTML",
-            "time": "231 hrs 4 mins"
+            "time": "236 hrs 36 mins"
         },
         {
             "language": "INI",
-            "time": "10 hrs 17 mins"
+            "time": "10 hrs 54 mins"
         },
         {
             "language": "JSON",
-            "time": "117 hrs 1 min"
+            "time": "117 hrs 58 mins"
         },
         {
             "language": "Java",
@@ -33,7 +37,7 @@
         },
         {
             "language": "JavaScript",
-            "time": "652 hrs 36 mins"
+            "time": "683 hrs 42 mins"
         },
         {
             "language": "Lua",
@@ -41,7 +45,7 @@
         },
         {
             "language": "Markdown",
-            "time": "11 hrs 34 mins"
+            "time": "11 hrs 50 mins"
         },
         {
             "language": "ObjectPascal",
@@ -49,11 +53,11 @@
         },
         {
             "language": "Python",
-            "time": "1,650 hrs 18 mins"
+            "time": "1,677 hrs 15 mins"
         },
         {
             "language": "Text",
-            "time": "241 hrs 48 mins"
+            "time": "251 hrs 5 mins"
         },
         {
             "language": "XML",

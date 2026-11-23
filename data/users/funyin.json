@@ -1,6 +1,19 @@
 {
-    "total_time": "0 mins",
-    "updated": false,
-    "elo": 208,
-    "languages": []
+    "total_time": "80 hrs 6 mins",
+    "updated": true,
+    "elo": 289,
+    "languages": [
+        {
+            "language": "Kotlin",
+            "time": "28 hrs 34 mins"
+        },
+        {
+            "language": "Markdown",
+            "time": "48 hrs 53 mins"
+        },
+        {
+            "language": "Python",
+            "time": "2 hrs 39 mins"
+        }
+    ]
 }

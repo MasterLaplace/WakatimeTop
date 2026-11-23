@@ -1,7 +1,7 @@
 {
-    "total_time": "3,335 hrs 42 mins",
+    "total_time": "3,438 hrs 54 mins",
     "updated": true,
-    "elo": 3336,
+    "elo": 3439,
     "languages": [
         {
             "language": "ActionScript",
@@ -17,7 +17,7 @@
         },
         {
             "language": "Bash",
-            "time": "1,490 hrs 25 mins"
+            "time": "1,503 hrs 14 mins"
         },
         {
             "language": "CFEngine3",
@@ -25,7 +25,7 @@
         },
         {
             "language": "CSS",
-            "time": "13 hrs 55 mins"
+            "time": "14 hrs 15 mins"
         },
         {
             "language": "Caddyfile",
@@ -33,19 +33,19 @@
         },
         {
             "language": "Cheetah",
-            "time": "10 hrs 13 mins"
+            "time": "12 hrs 16 mins"
         },
         {
             "language": "DNS Zone",
-            "time": "37 hrs 46 mins"
+            "time": "38 hrs 5 mins"
         },
         {
             "language": "Docker",
-            "time": "230 hrs 43 mins"
+            "time": "231 hrs 13 mins"
         },
         {
             "language": "EJS",
-            "time": "4 hrs 6 mins"
+            "time": "4 hrs 22 mins"
         },
         {
             "language": "Easytrieve",
@@ -61,15 +61,15 @@
         },
         {
             "language": "Git Config",
-            "time": "7 hrs 5 mins"
+            "time": "7 hrs 10 mins"
         },
         {
             "language": "Go",
-            "time": "242 hrs 54 mins"
+            "time": "282 hrs 24 mins"
         },
         {
             "language": "HTML",
-            "time": "80 hrs 41 mins"
+            "time": "80 hrs 43 mins"
         },
         {
             "language": "INI",
@@ -81,15 +81,15 @@
         },
         {
             "language": "JSON",
-            "time": "62 hrs 30 mins"
+            "time": "62 hrs 48 mins"
         },
         {
             "language": "JavaScript",
-            "time": "89 hrs 29 mins"
+            "time": "90 hrs 44 mins"
         },
         {
             "language": "Kotlin",
-            "time": "104 hrs 24 mins"
+            "time": "106 hrs 20 mins"
         },
         {
             "language": "Lua",
@@ -97,11 +97,11 @@
         },
         {
             "language": "Makefile",
-            "time": "9 hrs 34 mins"
+            "time": "9 hrs 56 mins"
         },
         {
             "language": "Markdown",
-            "time": "306 hrs 32 mins"
+            "time": "338 hrs 33 mins"
         },
         {
             "language": "Nginx configuration file",
@@ -109,7 +109,7 @@
         },
         {
             "language": "PHP",
-            "time": "26 hrs 38 mins"
+            "time": "27 hrs 32 mins"
         },
         {
             "language": "PowerShell",
@@ -121,7 +121,7 @@
         },
         {
             "language": "Python",
-            "time": "16 hrs 20 mins"
+            "time": "18 hrs 38 mins"
         },
         {
             "language": "RPMSpec",
@@ -129,7 +129,7 @@
         },
         {
             "language": "Roff",
-            "time": "6 hrs 21 mins"
+            "time": "6 hrs 51 mins"
         },
         {
             "language": "Ruby",
@@ -149,7 +149,7 @@
         },
         {
             "language": "Text",
-            "time": "69 hrs 35 mins"
+            "time": "70 hrs 55 mins"
         },
         {
             "language": "TypeScript",
@@ -173,11 +173,11 @@
         },
         {
             "language": "YAML",
-            "time": "191 hrs 10 mins"
+            "time": "194 hrs 15 mins"
         },
         {
             "language": "conf",
-            "time": "66 hrs 20 mins"
+            "time": "67 hrs 9 mins"
         },
         {
             "language": "fish",
@@ -186,6 +186,10 @@
         {
             "language": "sh",
             "time": "17 hrs 53 mins"
+        },
+        {
+            "language": "sshconfig",
+            "time": "2 hrs 30 mins"
         },
         {
             "language": "tmux",

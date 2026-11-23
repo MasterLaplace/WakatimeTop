@@ -1,15 +1,15 @@
 {
-    "total_time": "2,611 hrs 47 mins",
+    "total_time": "2,711 hrs 22 mins",
     "updated": true,
-    "elo": 2612,
+    "elo": 2712,
     "languages": [
         {
             "language": "Assembly",
-            "time": "52 hrs 11 mins"
+            "time": "52 hrs 16 mins"
         },
         {
             "language": "Bash",
-            "time": "26 hrs 44 mins"
+            "time": "27 hrs 18 mins"
         },
         {
             "language": "C",
@@ -17,11 +17,11 @@
         },
         {
             "language": "C++",
-            "time": "10 hrs 56 mins"
+            "time": "11 hrs 23 mins"
         },
         {
             "language": "CSS",
-            "time": "9 hrs 38 mins"
+            "time": "9 hrs 40 mins"
         },
         {
             "language": "Cuda",
@@ -29,11 +29,11 @@
         },
         {
             "language": "Docker",
-            "time": "3 hrs 24 mins"
+            "time": "3 hrs 39 mins"
         },
         {
             "language": "Git Config",
-            "time": "4 hrs 42 mins"
+            "time": "5 hrs 3 mins"
         },
         {
             "language": "GitIgnore file",
@@ -41,15 +41,15 @@
         },
         {
             "language": "HTML",
-            "time": "102 hrs 31 mins"
+            "time": "102 hrs 37 mins"
         },
         {
             "language": "INI",
-            "time": "7 hrs 15 mins"
+            "time": "7 hrs 29 mins"
         },
         {
             "language": "JSON",
-            "time": "29 hrs 2 mins"
+            "time": "31 hrs 23 mins"
         },
         {
             "language": "Java",
@@ -57,7 +57,7 @@
         },
         {
             "language": "JavaScript",
-            "time": "78 hrs 1 min"
+            "time": "82 hrs 44 mins"
         },
         {
             "language": "Jupyter",
@@ -73,7 +73,7 @@
         },
         {
             "language": "MATLAB",
-            "time": "6 hrs 16 mins"
+            "time": "15 hrs 49 mins"
         },
         {
             "language": "Makefile",
@@ -81,11 +81,11 @@
         },
         {
             "language": "Markdown",
-            "time": "80 hrs 15 mins"
+            "time": "93 hrs 28 mins"
         },
         {
             "language": "Nix",
-            "time": "294 hrs 3 mins"
+            "time": "307 hrs"
         },
         {
             "language": "Nix file",
@@ -93,11 +93,11 @@
         },
         {
             "language": "Python",
-            "time": "702 hrs 33 mins"
+            "time": "726 hrs 51 mins"
         },
         {
             "language": "Rust",
-            "time": "56 hrs 41 mins"
+            "time": "59 hrs 10 mins"
         },
         {
             "language": "SCSS",
@@ -109,7 +109,7 @@
         },
         {
             "language": "Svelte",
-            "time": "49 hrs 35 mins"
+            "time": "51 hrs 5 mins"
         },
         {
             "language": "SystemVerilog",
@@ -117,11 +117,11 @@
         },
         {
             "language": "TOML",
-            "time": "18 hrs 18 mins"
+            "time": "19 hrs 1 min"
         },
         {
             "language": "Tcl",
-            "time": "13 hrs 39 mins"
+            "time": "13 hrs 40 mins"
         },
         {
             "language": "TeX",
@@ -132,12 +132,16 @@
             "time": "46 hrs 48 mins"
         },
         {
+            "language": "TypeScript",
+            "time": "4 hrs 26 mins"
+        },
+        {
             "language": "Typst",
-            "time": "307 hrs 17 mins"
+            "time": "324 hrs 57 mins"
         },
         {
             "language": "V",
-            "time": "13 hrs 54 mins"
+            "time": "14 hrs 7 mins"
         },
         {
             "language": "XML",
@@ -145,11 +149,11 @@
         },
         {
             "language": "YAML",
-            "time": "87 hrs 29 mins"
+            "time": "89 hrs 53 mins"
         },
         {
             "language": "shell script",
-            "time": "4 hrs 43 mins"
+            "time": "5 hrs 43 mins"
         },
         {
             "language": "textmate",

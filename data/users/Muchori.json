@@ -1,23 +1,27 @@
 {
-    "total_time": "48 hrs 46 mins",
+    "total_time": "33 hrs 58 mins",
     "updated": true,
     "elo": 98,
     "languages": [
         {
-            "language": "Bash",
-            "time": "6 hrs 5 mins"
+            "language": "Go",
+            "time": "6 hrs 53 mins"
+        },
+        {
+            "language": "JSON",
+            "time": "5 hrs 37 mins"
         },
         {
             "language": "Markdown",
-            "time": "28 hrs 10 mins"
+            "time": "8 hrs 45 mins"
         },
         {
             "language": "Python",
-            "time": "12 hrs"
+            "time": "9 hrs 57 mins"
         },
         {
             "language": "Text",
-            "time": "2 hrs 31 mins"
+            "time": "2 hrs 46 mins"
         }
     ]
 }

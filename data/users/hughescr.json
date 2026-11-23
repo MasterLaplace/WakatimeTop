@@ -1,47 +1,47 @@
 {
-    "total_time": "1,453 hrs 2 mins",
+    "total_time": "1,665 hrs 50 mins",
     "updated": true,
-    "elo": 1454,
+    "elo": 1666,
     "languages": [
         {
             "language": "Bash",
-            "time": "62 hrs 32 mins"
+            "time": "67 hrs 42 mins"
         },
         {
             "language": "Go",
-            "time": "4 hrs 20 mins"
+            "time": "7 hrs 57 mins"
         },
         {
             "language": "Groff",
-            "time": "3 hrs 41 mins"
+            "time": "3 hrs 37 mins"
         },
         {
             "language": "HTML",
-            "time": "23 hrs 31 mins"
+            "time": "23 hrs 43 mins"
         },
         {
             "language": "Image (svg)",
-            "time": "2 hrs 32 mins"
+            "time": "2 hrs 36 mins"
         },
         {
             "language": "JSON",
-            "time": "23 hrs 54 mins"
+            "time": "27 hrs 13 mins"
         },
         {
             "language": "JavaScript",
-            "time": "95 hrs 6 mins"
+            "time": "116 hrs 31 mins"
         },
         {
             "language": "Markdown",
-            "time": "424 hrs 12 mins"
+            "time": "467 hrs 12 mins"
         },
         {
             "language": "Python",
-            "time": "76 hrs 14 mins"
+            "time": "92 hrs 27 mins"
         },
         {
             "language": "Rust",
-            "time": "163 hrs 47 mins"
+            "time": "237 hrs 54 mins"
         },
         {
             "language": "SCSS",
@@ -53,15 +53,15 @@
         },
         {
             "language": "TOML",
-            "time": "11 hrs 9 mins"
+            "time": "13 hrs 13 mins"
         },
         {
             "language": "Text",
-            "time": "25 hrs 45 mins"
+            "time": "33 hrs 6 mins"
         },
         {
             "language": "TypeScript",
-            "time": "255 hrs 15 mins"
+            "time": "283 hrs 52 mins"
         },
         {
             "language": "Typst",
@@ -73,11 +73,11 @@
         },
         {
             "language": "YAML",
-            "time": "17 hrs 41 mins"
+            "time": "18 hrs 8 mins"
         },
         {
             "language": "sh",
-            "time": "197 hrs 24 mins"
+            "time": "204 hrs 40 mins"
         }
     ]
 }

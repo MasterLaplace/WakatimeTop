@@ -1,15 +1,19 @@
 {
-    "total_time": "1,236 hrs 52 mins",
+    "total_time": "1,403 hrs 11 mins",
     "updated": true,
-    "elo": 1237,
+    "elo": 1404,
     "languages": [
         {
+            "language": "Bash",
+            "time": "3 hrs 2 mins"
+        },
+        {
             "language": "C#",
-            "time": "25 hrs 19 mins"
+            "time": "98 hrs 14 mins"
         },
         {
             "language": "C++",
-            "time": "239 hrs 44 mins"
+            "time": "255 hrs 10 mins"
         },
         {
             "language": "CSS",
@@ -17,23 +21,23 @@
         },
         {
             "language": "HTML",
-            "time": "36 hrs 9 mins"
+            "time": "36 hrs 34 mins"
         },
         {
             "language": "JSON",
-            "time": "7 hrs 52 mins"
+            "time": "9 hrs 11 mins"
         },
         {
             "language": "JavaScript",
-            "time": "108 hrs 24 mins"
+            "time": "109 hrs 22 mins"
         },
         {
             "language": "Markdown",
-            "time": "10 hrs 36 mins"
+            "time": "33 hrs 56 mins"
         },
         {
             "language": "Objective-C++",
-            "time": "5 hrs 11 mins"
+            "time": "21 hrs 6 mins"
         },
         {
             "language": "PHP",
@@ -45,19 +49,19 @@
         },
         {
             "language": "Pawn",
-            "time": "498 hrs 56 mins"
+            "time": "499 hrs 7 mins"
         },
         {
             "language": "Python",
-            "time": "52 hrs 42 mins"
+            "time": "63 hrs 1 min"
         },
         {
             "language": "Text",
-            "time": "4 hrs 15 mins"
+            "time": "6 hrs 27 mins"
         },
         {
             "language": "TypeScript",
-            "time": "20 hrs 54 mins"
+            "time": "41 hrs 11 mins"
         }
     ]
 }

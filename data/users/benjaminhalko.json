@@ -1,7 +1,7 @@
 {
-    "total_time": "3,898 hrs 12 mins",
+    "total_time": "4,249 hrs 14 mins",
     "updated": true,
-    "elo": 3899,
+    "elo": 4250,
     "languages": [
         {
             "language": "Assembly",
@@ -9,27 +9,27 @@
         },
         {
             "language": "Astro",
-            "time": "11 hrs 41 mins"
+            "time": "13 hrs 34 mins"
         },
         {
             "language": "Bash",
-            "time": "43 hrs 37 mins"
+            "time": "61 hrs 10 mins"
         },
         {
             "language": "Batchfile",
-            "time": "7 hrs 56 mins"
+            "time": "8 hrs 24 mins"
         },
         {
             "language": "C",
-            "time": "75 hrs 57 mins"
+            "time": "76 hrs 3 mins"
         },
         {
             "language": "C#",
-            "time": "91 hrs 54 mins"
+            "time": "93 hrs 52 mins"
         },
         {
             "language": "C++",
-            "time": "337 hrs 22 mins"
+            "time": "337 hrs 38 mins"
         },
         {
             "language": "CMake",
@@ -37,7 +37,7 @@
         },
         {
             "language": "CSS",
-            "time": "85 hrs 13 mins"
+            "time": "85 hrs 51 mins"
         },
         {
             "language": "Dart",
@@ -49,15 +49,15 @@
         },
         {
             "language": "GLSL",
-            "time": "5 hrs 32 mins"
+            "time": "5 hrs 35 mins"
         },
         {
             "language": "Game Maker Language",
-            "time": "123 hrs 17 mins"
+            "time": "126 hrs 48 mins"
         },
         {
             "language": "Git Config",
-            "time": "5 hrs 52 mins"
+            "time": "5 hrs 54 mins"
         },
         {
             "language": "GitIgnore file",
@@ -69,31 +69,31 @@
         },
         {
             "language": "Groovy",
-            "time": "4 hrs 12 mins"
+            "time": "4 hrs 23 mins"
         },
         {
             "language": "HTML",
-            "time": "81 hrs 30 mins"
+            "time": "81 hrs 48 mins"
         },
         {
             "language": "INI",
-            "time": "5 hrs 7 mins"
+            "time": "5 hrs 8 mins"
         },
         {
             "language": "Image (png)",
-            "time": "21 hrs 3 mins"
+            "time": "37 hrs 29 mins"
         },
         {
             "language": "Image (svg)",
-            "time": "14 hrs 28 mins"
+            "time": "14 hrs 38 mins"
         },
         {
             "language": "JSON",
-            "time": "181 hrs 9 mins"
+            "time": "183 hrs 35 mins"
         },
         {
             "language": "Java",
-            "time": "27 hrs 30 mins"
+            "time": "27 hrs 32 mins"
         },
         {
             "language": "Java Properties",
@@ -101,15 +101,19 @@
         },
         {
             "language": "JavaScript",
-            "time": "157 hrs 24 mins"
+            "time": "162 hrs 25 mins"
         },
         {
             "language": "Kotlin",
-            "time": "97 hrs 59 mins"
+            "time": "98 hrs 59 mins"
         },
         {
             "language": "LeetCode",
             "time": "34 hrs 29 mins"
+        },
+        {
+            "language": "Lua",
+            "time": "8 hrs 55 mins"
         },
         {
             "language": "Makefile",
@@ -117,7 +121,7 @@
         },
         {
             "language": "Markdown",
-            "time": "289 hrs 1 min"
+            "time": "333 hrs 12 mins"
         },
         {
             "language": "Meson",
@@ -125,7 +129,7 @@
         },
         {
             "language": "Objective-C",
-            "time": "8 hrs 40 mins"
+            "time": "8 hrs 46 mins"
         },
         {
             "language": "Objective-C++",
@@ -137,7 +141,7 @@
         },
         {
             "language": "PowerShell",
-            "time": "120 hrs 24 mins"
+            "time": "163 hrs 2 mins"
         },
         {
             "language": "Properties",
@@ -145,11 +149,11 @@
         },
         {
             "language": "Python",
-            "time": "296 hrs 48 mins"
+            "time": "401 hrs 52 mins"
         },
         {
             "language": "Rust",
-            "time": "829 hrs 30 mins"
+            "time": "904 hrs 40 mins"
         },
         {
             "language": "SCSS",
@@ -165,35 +169,35 @@
         },
         {
             "language": "Swift",
-            "time": "3 hrs 2 mins"
+            "time": "3 hrs 6 mins"
         },
         {
             "language": "TOML",
-            "time": "69 hrs 37 mins"
+            "time": "73 hrs 31 mins"
         },
         {
             "language": "Text",
-            "time": "52 hrs 6 mins"
+            "time": "62 hrs 40 mins"
         },
         {
             "language": "TypeScript",
-            "time": "433 hrs 34 mins"
+            "time": "439 hrs 50 mins"
         },
         {
             "language": "XML",
-            "time": "17 hrs 38 mins"
+            "time": "18 hrs 34 mins"
         },
         {
             "language": "YAML",
-            "time": "108 hrs 10 mins"
+            "time": "109 hrs 9 mins"
         },
         {
             "language": "Yacc",
-            "time": "10 hrs 8 mins"
+            "time": "10 hrs 14 mins"
         },
         {
             "language": "git ignore",
-            "time": "3 hrs 1 min"
+            "time": "3 hrs 7 mins"
         }
     ]
 }

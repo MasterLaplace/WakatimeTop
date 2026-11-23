@@ -1,11 +1,11 @@
 {
-    "total_time": "649 hrs 24 mins",
+    "total_time": "650 hrs 3 mins",
     "updated": true,
-    "elo": 886,
+    "elo": 887,
     "languages": [
         {
             "language": "Bash",
-            "time": "47 hrs 29 mins"
+            "time": "50 hrs 1 min"
         },
         {
             "language": "CSS",
@@ -13,23 +13,27 @@
         },
         {
             "language": "HTML",
-            "time": "3 hrs 55 mins"
+            "time": "3 hrs 46 mins"
+        },
+        {
+            "language": "Image (svg)",
+            "time": "3 hrs 2 mins"
         },
         {
             "language": "JSON",
-            "time": "40 hrs 58 mins"
+            "time": "41 hrs 23 mins"
         },
         {
             "language": "JavaScript",
-            "time": "20 hrs 20 mins"
+            "time": "20 hrs 21 mins"
         },
         {
             "language": "Markdown",
-            "time": "58 hrs 6 mins"
+            "time": "62 hrs 48 mins"
         },
         {
             "language": "PHP",
-            "time": "5 hrs 29 mins"
+            "time": "4 hrs 56 mins"
         },
         {
             "language": "SCSS",
@@ -37,15 +41,15 @@
         },
         {
             "language": "Text",
-            "time": "6 hrs 24 mins"
+            "time": "5 hrs 36 mins"
         },
         {
             "language": "TypeScript",
-            "time": "436 hrs 27 mins"
+            "time": "427 hrs 25 mins"
         },
         {
             "language": "YAML",
-            "time": "15 hrs 9 mins"
+            "time": "15 hrs 38 mins"
         }
     ]
 }

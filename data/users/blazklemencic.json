@@ -1,7 +1,7 @@
 {
-    "total_time": "304 hrs 27 mins",
-    "updated": false,
-    "elo": 295,
+    "total_time": "325 hrs 48 mins",
+    "updated": true,
+    "elo": 316,
     "languages": [
         {
             "language": "Astro",
@@ -9,7 +9,7 @@
         },
         {
             "language": "Bash",
-            "time": "3 hrs 59 mins"
+            "time": "5 hrs 7 mins"
         },
         {
             "language": "Dart",
@@ -25,7 +25,7 @@
         },
         {
             "language": "Go",
-            "time": "16 hrs 51 mins"
+            "time": "19 hrs 11 mins"
         },
         {
             "language": "Groovy",
@@ -37,19 +37,19 @@
         },
         {
             "language": "JSON",
-            "time": "5 hrs 32 mins"
+            "time": "5 hrs 38 mins"
         },
         {
             "language": "Java",
-            "time": "31 hrs 15 mins"
+            "time": "31 hrs 16 mins"
         },
         {
             "language": "JavaScript",
-            "time": "16 hrs 33 mins"
+            "time": "26 hrs 8 mins"
         },
         {
             "language": "Kotlin",
-            "time": "4 hrs 46 mins"
+            "time": "12 hrs 35 mins"
         },
         {
             "language": "Rust",
@@ -61,7 +61,7 @@
         },
         {
             "language": "TypeScript",
-            "time": "33 hrs"
+            "time": "33 hrs 22 mins"
         },
         {
             "language": "Vue.js",

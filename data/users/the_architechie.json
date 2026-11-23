@@ -1,8 +1,12 @@
 {
-    "total_time": "10 hrs 34 mins",
+    "total_time": "13 hrs 6 mins",
     "updated": true,
-    "elo": 189,
+    "elo": 192,
     "languages": [
+        {
+            "language": "HTTP Request",
+            "time": "2 hrs 32 mins"
+        },
         {
             "language": "Java",
             "time": "10 hrs 34 mins"

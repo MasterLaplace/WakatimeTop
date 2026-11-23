@@ -1,15 +1,23 @@
 {
-    "total_time": "19 hrs 52 mins",
+    "total_time": "39 hrs 50 mins",
     "updated": true,
-    "elo": 140,
+    "elo": 160,
     "languages": [
         {
             "language": "Lean4",
-            "time": "11 hrs 55 mins"
+            "time": "18 hrs 5 mins"
         },
         {
             "language": "Markdown",
-            "time": "5 hrs 1 min"
+            "time": "8 hrs 1 min"
+        },
+        {
+            "language": "Python",
+            "time": "3 hrs 37 mins"
+        },
+        {
+            "language": "Rust",
+            "time": "7 hrs 11 mins"
         },
         {
             "language": "TeX",

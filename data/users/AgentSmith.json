@@ -1,11 +1,11 @@
 {
-    "total_time": "375 hrs 44 mins",
+    "total_time": "303 hrs 26 mins",
     "updated": true,
     "elo": 1379,
     "languages": [
         {
             "language": "Bash",
-            "time": "8 hrs 1 min"
+            "time": "7 hrs 46 mins"
         },
         {
             "language": "C#",
@@ -17,19 +17,15 @@
         },
         {
             "language": "JSON",
-            "time": "14 hrs 34 mins"
-        },
-        {
-            "language": "LLVM-MIR",
-            "time": "2 hrs 38 mins"
+            "time": "12 hrs 54 mins"
         },
         {
             "language": "Markdown",
-            "time": "45 hrs 45 mins"
+            "time": "32 hrs 54 mins"
         },
         {
             "language": "PHP",
-            "time": "108 hrs 41 mins"
+            "time": "80 hrs 7 mins"
         },
         {
             "language": "Pivot Lang",
@@ -41,11 +37,11 @@
         },
         {
             "language": "Rust",
-            "time": "126 hrs 21 mins"
+            "time": "100 hrs 15 mins"
         },
         {
             "language": "TOML",
-            "time": "20 hrs 19 mins"
+            "time": "20 hrs 5 mins"
         },
         {
             "language": "TypeScript",

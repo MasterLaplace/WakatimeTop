@@ -1,11 +1,11 @@
 {
-    "total_time": "101 hrs 35 mins",
+    "total_time": "112 hrs 19 mins",
     "updated": true,
-    "elo": 2844,
+    "elo": 2855,
     "languages": [
         {
             "language": "CSV",
-            "time": "3 hrs"
+            "time": "18 hrs 17 mins"
         },
         {
             "language": "Git",
@@ -13,11 +13,11 @@
         },
         {
             "language": "Jupyter",
-            "time": "23 hrs 9 mins"
+            "time": "47 hrs 43 mins"
         },
         {
             "language": "Markdown",
-            "time": "5 hrs 50 mins"
+            "time": "4 hrs 38 mins"
         },
         {
             "language": "Mermaid",
@@ -25,11 +25,23 @@
         },
         {
             "language": "Python",
-            "time": "54 hrs 58 mins"
+            "time": "4 hrs 23 mins"
         },
         {
-            "language": "TOML",
-            "time": "5 hrs 52 mins"
+            "language": "Quarto",
+            "time": "7 hrs 24 mins"
+        },
+        {
+            "language": "R",
+            "time": "15 hrs 13 mins"
+        },
+        {
+            "language": "RMarkdown",
+            "time": "2 hrs 50 mins"
+        },
+        {
+            "language": "SQL",
+            "time": "3 hrs 5 mins"
         }
     ]
 }

@@ -1,11 +1,15 @@
 {
-    "total_time": "37 hrs 50 mins",
+    "total_time": "49 hrs",
     "updated": true,
-    "elo": 99,
+    "elo": 110,
     "languages": [
         {
+            "language": "Text",
+            "time": "5 hrs 11 mins"
+        },
+        {
             "language": "TypeScript",
-            "time": "24 hrs 4 mins"
+            "time": "30 hrs 3 mins"
         },
         {
             "language": "Vue",

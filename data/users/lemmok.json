@@ -1,15 +1,15 @@
 {
-    "total_time": "798 hrs 2 mins",
+    "total_time": "740 hrs 57 mins",
     "updated": true,
     "elo": 799,
     "languages": [
         {
             "language": "Assembly",
-            "time": "3 hrs 36 mins"
+            "time": "3 hrs 30 mins"
         },
         {
             "language": "Bash",
-            "time": "2 hrs 43 mins"
+            "time": "2 hrs 58 mins"
         },
         {
             "language": "Bison Grammar File",
@@ -17,15 +17,11 @@
         },
         {
             "language": "C",
-            "time": "144 hrs 37 mins"
+            "time": "61 hrs 25 mins"
         },
         {
             "language": "C++",
-            "time": "16 hrs 31 mins"
-        },
-        {
-            "language": "C/C",
-            "time": "6 hrs 5 mins"
+            "time": "15 hrs 38 mins"
         },
         {
             "language": "HTML",
@@ -33,43 +29,43 @@
         },
         {
             "language": "JSON",
-            "time": "5 hrs 53 mins"
+            "time": "5 hrs 52 mins"
         },
         {
             "language": "JavaScript",
-            "time": "25 hrs 39 mins"
+            "time": "27 hrs 54 mins"
         },
         {
             "language": "Makefile",
-            "time": "4 hrs 17 mins"
+            "time": "2 hrs 45 mins"
         },
         {
             "language": "Markdown",
-            "time": "86 hrs 17 mins"
+            "time": "91 hrs 9 mins"
         },
         {
             "language": "Nix",
-            "time": "3 hrs 7 mins"
+            "time": "3 hrs 45 mins"
         },
         {
             "language": "Python",
-            "time": "25 hrs 14 mins"
+            "time": "25 hrs 3 mins"
         },
         {
             "language": "Rust",
-            "time": "384 hrs 45 mins"
+            "time": "409 hrs 47 mins"
         },
         {
             "language": "TOML",
-            "time": "11 hrs 25 mins"
+            "time": "12 hrs 40 mins"
         },
         {
             "language": "Text",
-            "time": "13 hrs 5 mins"
+            "time": "10 hrs 12 mins"
         },
         {
             "language": "TypeScript",
-            "time": "36 hrs 29 mins"
+            "time": "39 hrs 54 mins"
         },
         {
             "language": "Typst",
@@ -77,7 +73,7 @@
         },
         {
             "language": "YAML",
-            "time": "4 hrs 37 mins"
+            "time": "4 hrs 43 mins"
         },
         {
             "language": "Zig",

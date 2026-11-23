@@ -1,11 +1,11 @@
 {
-    "total_time": "4,674 hrs 21 mins",
+    "total_time": "4,763 hrs 38 mins",
     "updated": true,
-    "elo": 4675,
+    "elo": 4764,
     "languages": [
         {
             "language": "Bash",
-            "time": "3 hrs 36 mins"
+            "time": "4 hrs 35 mins"
         },
         {
             "language": "Batch",
@@ -13,7 +13,7 @@
         },
         {
             "language": "Batchfile",
-            "time": "6 hrs 51 mins"
+            "time": "7 hrs"
         },
         {
             "language": "C",
@@ -21,47 +21,47 @@
         },
         {
             "language": "C#",
-            "time": "11 hrs 34 mins"
+            "time": "35 hrs 32 mins"
         },
         {
             "language": "CSS",
-            "time": "32 hrs 29 mins"
+            "time": "33 hrs 4 mins"
         },
         {
             "language": "GDScript3",
-            "time": "228 hrs 3 mins"
+            "time": "231 hrs 41 mins"
         },
         {
             "language": "GitIgnore file",
-            "time": "8 hrs 14 mins"
+            "time": "8 hrs 15 mins"
         },
         {
             "language": "Go",
-            "time": "8 hrs 12 mins"
+            "time": "8 hrs 17 mins"
         },
         {
             "language": "Gradle",
-            "time": "42 hrs 18 mins"
+            "time": "42 hrs 19 mins"
         },
         {
             "language": "Groovy",
-            "time": "52 hrs 32 mins"
+            "time": "53 hrs 14 mins"
         },
         {
             "language": "HTML",
-            "time": "14 hrs 13 mins"
+            "time": "14 hrs 52 mins"
         },
         {
             "language": "JSON",
-            "time": "163 hrs 7 mins"
+            "time": "164 hrs 41 mins"
         },
         {
             "language": "Java",
-            "time": "3,472 hrs 53 mins"
+            "time": "3,488 hrs 55 mins"
         },
         {
             "language": "Java Properties",
-            "time": "10 hrs 18 mins"
+            "time": "11 hrs 36 mins"
         },
         {
             "language": "JavaScript",
@@ -69,7 +69,7 @@
         },
         {
             "language": "Kotlin",
-            "time": "73 hrs 43 mins"
+            "time": "74 hrs 50 mins"
         },
         {
             "language": "Lua",
@@ -77,31 +77,39 @@
         },
         {
             "language": "Markdown",
-            "time": "55 hrs 16 mins"
+            "time": "70 hrs 11 mins"
         },
         {
             "language": "Mixin Json Configuration",
             "time": "3 hrs 15 mins"
         },
         {
+            "language": "PowerShell",
+            "time": "2 hrs 37 mins"
+        },
+        {
             "language": "Properties",
-            "time": "13 hrs 37 mins"
+            "time": "13 hrs 39 mins"
         },
         {
             "language": "Python",
-            "time": "106 hrs 20 mins"
+            "time": "108 hrs 58 mins"
+        },
+        {
+            "language": "SQL",
+            "time": "2 hrs 48 mins"
         },
         {
             "language": "TOML",
-            "time": "13 hrs 7 mins"
+            "time": "13 hrs 8 mins"
         },
         {
             "language": "Text",
-            "time": "11 hrs 48 mins"
+            "time": "13 hrs 33 mins"
         },
         {
             "language": "TypeScript",
-            "time": "165 hrs 28 mins"
+            "time": "178 hrs 39 mins"
         },
         {
             "language": "Verse",
@@ -109,7 +117,7 @@
         },
         {
             "language": "XML",
-            "time": "8 hrs 26 mins"
+            "time": "8 hrs 42 mins"
         },
         {
             "language": "YAML",
@@ -117,7 +125,7 @@
         },
         {
             "language": "textmate",
-            "time": "3 hrs 10 mins"
+            "time": "3 hrs 26 mins"
         }
     ]
 }

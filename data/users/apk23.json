@@ -1,23 +1,31 @@
 {
-    "total_time": "1,053 hrs 36 mins",
+    "total_time": "1,323 hrs 34 mins",
     "updated": true,
-    "elo": 1054,
+    "elo": 1324,
     "languages": [
         {
             "language": "Bash",
-            "time": "218 hrs 15 mins"
+            "time": "228 hrs 38 mins"
         },
         {
             "language": "C++",
-            "time": "13 hrs 13 mins"
+            "time": "22 hrs 42 mins"
         },
         {
             "language": "CSV",
-            "time": "5 hrs 2 mins"
+            "time": "5 hrs 51 mins"
+        },
+        {
+            "language": "Cuda",
+            "time": "4 hrs 30 mins"
+        },
+        {
+            "language": "Diff",
+            "time": "4 hrs 57 mins"
         },
         {
             "language": "Git Config",
-            "time": "4 hrs 25 mins"
+            "time": "5 hrs 11 mins"
         },
         {
             "language": "Image (png)",
@@ -25,11 +33,15 @@
         },
         {
             "language": "JSON",
-            "time": "40 hrs 14 mins"
+            "time": "42 hrs 43 mins"
+        },
+        {
+            "language": "MLIR",
+            "time": "3 hrs 25 mins"
         },
         {
             "language": "Markdown",
-            "time": "348 hrs 21 mins"
+            "time": "432 hrs 10 mins"
         },
         {
             "language": "PowerShell",
@@ -37,15 +49,15 @@
         },
         {
             "language": "Python",
-            "time": "334 hrs 29 mins"
+            "time": "443 hrs 22 mins"
         },
         {
             "language": "TeX",
-            "time": "52 hrs 52 mins"
+            "time": "85 hrs 23 mins"
         },
         {
             "language": "Text",
-            "time": "15 hrs 16 mins"
+            "time": "23 hrs 13 mins"
         },
         {
             "language": "TypeScript",

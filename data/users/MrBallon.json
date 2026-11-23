@@ -1,11 +1,11 @@
 {
-    "total_time": "2,865 hrs 28 mins",
-    "updated": false,
-    "elo": 2866,
+    "total_time": "2,873 hrs 30 mins",
+    "updated": true,
+    "elo": 2874,
     "languages": [
         {
             "language": "Bash",
-            "time": "20 hrs 36 mins"
+            "time": "20 hrs 44 mins"
         },
         {
             "language": "C",
@@ -41,7 +41,7 @@
         },
         {
             "language": "JSON",
-            "time": "50 hrs 38 mins"
+            "time": "51 hrs 6 mins"
         },
         {
             "language": "Java",
@@ -61,11 +61,11 @@
         },
         {
             "language": "Markdown",
-            "time": "90 hrs 5 mins"
+            "time": "90 hrs 6 mins"
         },
         {
             "language": "Python",
-            "time": "196 hrs 50 mins"
+            "time": "198 hrs 38 mins"
         },
         {
             "language": "Rust",
@@ -85,11 +85,11 @@
         },
         {
             "language": "Text",
-            "time": "10 hrs 10 mins"
+            "time": "10 hrs 17 mins"
         },
         {
             "language": "TypeScript",
-            "time": "1,293 hrs 12 mins"
+            "time": "1,296 hrs 11 mins"
         },
         {
             "language": "Typst",
@@ -102,6 +102,10 @@
         {
             "language": "YAML",
             "time": "17 hrs 31 mins"
+        },
+        {
+            "language": "conf",
+            "time": "2 hrs 31 mins"
         },
         {
             "language": "netrw",

@@ -1,15 +1,19 @@
 {
-    "total_time": "1,931 hrs 56 mins",
-    "updated": false,
-    "elo": 1928,
+    "total_time": "1,938 hrs 10 mins",
+    "updated": true,
+    "elo": 1935,
     "languages": [
         {
+            "language": "C",
+            "time": "2 hrs 32 mins"
+        },
+        {
             "language": "C++",
-            "time": "4 hrs 9 mins"
+            "time": "4 hrs 10 mins"
         },
         {
             "language": "CSS",
-            "time": "392 hrs 27 mins"
+            "time": "392 hrs 33 mins"
         },
         {
             "language": "Dart",
@@ -21,15 +25,15 @@
         },
         {
             "language": "HTML",
-            "time": "221 hrs 32 mins"
+            "time": "223 hrs 43 mins"
         },
         {
             "language": "JSON",
-            "time": "41 hrs 52 mins"
+            "time": "42 hrs 28 mins"
         },
         {
             "language": "JavaScript",
-            "time": "893 hrs 22 mins"
+            "time": "894 hrs 3 mins"
         },
         {
             "language": "Markdown",
@@ -53,7 +57,7 @@
         },
         {
             "language": "TypeScript",
-            "time": "49 hrs 32 mins"
+            "time": "49 hrs 39 mins"
         },
         {
             "language": "Vue.js",

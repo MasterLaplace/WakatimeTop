@@ -1,5 +1,5 @@
 {
-    "total_time": "1,107 hrs 25 mins",
+    "total_time": "1,018 hrs 25 mins",
     "updated": true,
     "elo": 1393,
     "languages": [
@@ -16,10 +16,6 @@
             "time": "6 hrs 34 mins"
         },
         {
-            "language": "CSS",
-            "time": "2 hrs 30 mins"
-        },
-        {
             "language": "Dart",
             "time": "10 hrs 8 mins"
         },
@@ -29,19 +25,19 @@
         },
         {
             "language": "Git Config",
-            "time": "4 hrs 19 mins"
+            "time": "4 hrs 17 mins"
         },
         {
             "language": "Go",
-            "time": "258 hrs 45 mins"
+            "time": "214 hrs 46 mins"
         },
         {
             "language": "JSON",
-            "time": "40 hrs 27 mins"
+            "time": "40 hrs 11 mins"
         },
         {
             "language": "JavaScript",
-            "time": "4 hrs 19 mins"
+            "time": "4 hrs 18 mins"
         },
         {
             "language": "Lua",
@@ -49,7 +45,7 @@
         },
         {
             "language": "Markdown",
-            "time": "181 hrs 3 mins"
+            "time": "173 hrs 5 mins"
         },
         {
             "language": "NSIS",
@@ -65,7 +61,7 @@
         },
         {
             "language": "Rust",
-            "time": "286 hrs 49 mins"
+            "time": "286 hrs 40 mins"
         },
         {
             "language": "TOML",
@@ -73,11 +69,11 @@
         },
         {
             "language": "Text",
-            "time": "7 hrs 49 mins"
+            "time": "7 hrs 47 mins"
         },
         {
             "language": "TypeScript",
-            "time": "58 hrs 28 mins"
+            "time": "54 hrs 4 mins"
         },
         {
             "language": "Vue",
@@ -85,11 +81,11 @@
         },
         {
             "language": "Vue.js",
-            "time": "64 hrs 30 mins"
+            "time": "34 hrs 52 mins"
         },
         {
             "language": "YAML",
-            "time": "13 hrs 14 mins"
+            "time": "13 hrs 13 mins"
         }
     ]
 }

@@ -1,7 +1,7 @@
 {
-    "total_time": "1,666 hrs 1 mins",
+    "total_time": "1,676 hrs 33 mins",
     "updated": true,
-    "elo": 1667,
+    "elo": 1677,
     "languages": [
         {
             "language": "ANTLR",
@@ -9,7 +9,7 @@
         },
         {
             "language": "Bash",
-            "time": "20 hrs"
+            "time": "20 hrs 39 mins"
         },
         {
             "language": "C",
@@ -21,11 +21,11 @@
         },
         {
             "language": "CSS",
-            "time": "32 hrs 35 mins"
+            "time": "32 hrs 40 mins"
         },
         {
             "language": "CSV",
-            "time": "3 hrs 43 mins"
+            "time": "3 hrs 56 mins"
         },
         {
             "language": "Docker",
@@ -37,11 +37,11 @@
         },
         {
             "language": "Git Config",
-            "time": "3 hrs 46 mins"
+            "time": "3 hrs 47 mins"
         },
         {
             "language": "Go",
-            "time": "451 hrs 38 mins"
+            "time": "451 hrs 41 mins"
         },
         {
             "language": "Goose",
@@ -49,11 +49,11 @@
         },
         {
             "language": "HTML",
-            "time": "40 hrs 15 mins"
+            "time": "40 hrs 40 mins"
         },
         {
             "language": "JSON",
-            "time": "43 hrs 13 mins"
+            "time": "44 hrs 24 mins"
         },
         {
             "language": "Java",
@@ -61,11 +61,11 @@
         },
         {
             "language": "JavaScript",
-            "time": "9 hrs 51 mins"
+            "time": "10 hrs 15 mins"
         },
         {
             "language": "KDL",
-            "time": "14 hrs 48 mins"
+            "time": "14 hrs 51 mins"
         },
         {
             "language": "MATLAB",
@@ -77,7 +77,7 @@
         },
         {
             "language": "Markdown",
-            "time": "104 hrs 22 mins"
+            "time": "107 hrs 33 mins"
         },
         {
             "language": "OpenSCAD",
@@ -89,7 +89,7 @@
         },
         {
             "language": "Python",
-            "time": "14 hrs 51 mins"
+            "time": "17 hrs 45 mins"
         },
         {
             "language": "QML",
@@ -113,7 +113,7 @@
         },
         {
             "language": "Svelte",
-            "time": "31 hrs 58 mins"
+            "time": "32 hrs"
         },
         {
             "language": "TOML",
@@ -129,7 +129,7 @@
         },
         {
             "language": "TypeScript",
-            "time": "389 hrs 4 mins"
+            "time": "390 hrs"
         },
         {
             "language": "Typst",
@@ -137,7 +137,7 @@
         },
         {
             "language": "YAML",
-            "time": "19 hrs 32 mins"
+            "time": "19 hrs 54 mins"
         },
         {
             "language": "fish",
@@ -145,7 +145,7 @@
         },
         {
             "language": "templ",
-            "time": "44 hrs 9 mins"
+            "time": "44 hrs 12 mins"
         }
     ]
 }

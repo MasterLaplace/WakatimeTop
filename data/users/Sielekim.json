@@ -1,11 +1,15 @@
 {
-    "total_time": "17 hrs 42 mins",
+    "total_time": "28 hrs 48 mins",
     "updated": true,
-    "elo": 103,
+    "elo": 114,
     "languages": [
         {
             "language": "Go",
             "time": "4 hrs"
+        },
+        {
+            "language": "Kotlin",
+            "time": "11 hrs 6 mins"
         },
         {
             "language": "Swift",

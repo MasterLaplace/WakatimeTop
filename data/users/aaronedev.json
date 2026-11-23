@@ -1,7 +1,7 @@
 {
-    "total_time": "4,180 hrs 20 mins",
+    "total_time": "4,286 hrs 58 mins",
     "updated": true,
-    "elo": 4181,
+    "elo": 4287,
     "languages": [
         {
             "language": "Apache Config",
@@ -9,11 +9,11 @@
         },
         {
             "language": "AutoHotkey",
-            "time": "34 hrs 25 mins"
+            "time": "34 hrs 40 mins"
         },
         {
             "language": "Bash",
-            "time": "365 hrs 11 mins"
+            "time": "367 hrs 56 mins"
         },
         {
             "language": "Batchfile",
@@ -21,7 +21,7 @@
         },
         {
             "language": "CSS",
-            "time": "97 hrs 41 mins"
+            "time": "97 hrs 58 mins"
         },
         {
             "language": "CSV",
@@ -29,11 +29,11 @@
         },
         {
             "language": "Desktop file",
-            "time": "16 hrs 31 mins"
+            "time": "16 hrs 40 mins"
         },
         {
             "language": "Docker",
-            "time": "8 hrs 48 mins"
+            "time": "8 hrs 49 mins"
         },
         {
             "language": "E-mail",
@@ -45,31 +45,31 @@
         },
         {
             "language": "GLSL",
-            "time": "4 hrs 28 mins"
+            "time": "4 hrs 30 mins"
         },
         {
             "language": "Git Config",
-            "time": "11 hrs 44 mins"
+            "time": "11 hrs 45 mins"
         },
         {
             "language": "Go",
-            "time": "9 hrs 17 mins"
+            "time": "9 hrs 38 mins"
         },
         {
             "language": "HTML",
-            "time": "27 hrs 4 mins"
+            "time": "27 hrs 30 mins"
         },
         {
             "language": "INI",
-            "time": "44 hrs 8 mins"
+            "time": "44 hrs 22 mins"
         },
         {
             "language": "Image (png)",
-            "time": "3 hrs 33 mins"
+            "time": "3 hrs 38 mins"
         },
         {
             "language": "JSON",
-            "time": "225 hrs 33 mins"
+            "time": "229 hrs 18 mins"
         },
         {
             "language": "Java Properties",
@@ -77,19 +77,19 @@
         },
         {
             "language": "JavaScript",
-            "time": "74 hrs 3 mins"
+            "time": "83 hrs 46 mins"
         },
         {
             "language": "Lua",
-            "time": "358 hrs 2 mins"
+            "time": "363 hrs 34 mins"
         },
         {
             "language": "Makefile",
-            "time": "17 hrs 41 mins"
+            "time": "17 hrs 55 mins"
         },
         {
             "language": "Markdown",
-            "time": "489 hrs 16 mins"
+            "time": "511 hrs 30 mins"
         },
         {
             "language": "Nix",
@@ -101,15 +101,15 @@
         },
         {
             "language": "PowerShell",
-            "time": "153 hrs 24 mins"
+            "time": "153 hrs 26 mins"
         },
         {
             "language": "Python",
-            "time": "358 hrs 56 mins"
+            "time": "402 hrs 39 mins"
         },
         {
             "language": "QML",
-            "time": "32 hrs 16 mins"
+            "time": "38 hrs 4 mins"
         },
         {
             "language": "RON",
@@ -117,19 +117,19 @@
         },
         {
             "language": "Rust",
-            "time": "8 hrs 10 mins"
+            "time": "9 hrs 5 mins"
         },
         {
             "language": "SCSS",
-            "time": "16 hrs 31 mins"
+            "time": "16 hrs 32 mins"
         },
         {
             "language": "Scheme",
-            "time": "2 hrs 49 mins"
+            "time": "2 hrs 52 mins"
         },
         {
             "language": "Shell",
-            "time": "31 hrs 49 mins"
+            "time": "33 hrs 55 mins"
         },
         {
             "language": "Smarty",
@@ -145,7 +145,7 @@
         },
         {
             "language": "TOML",
-            "time": "189 hrs 33 mins"
+            "time": "191 hrs 8 mins"
         },
         {
             "language": "TeX",
@@ -153,11 +153,11 @@
         },
         {
             "language": "Text",
-            "time": "51 hrs 1 min"
+            "time": "51 hrs 24 mins"
         },
         {
             "language": "TypeScript",
-            "time": "441 hrs 49 mins"
+            "time": "444 hrs 47 mins"
         },
         {
             "language": "Vim Script",
@@ -169,11 +169,11 @@
         },
         {
             "language": "XML",
-            "time": "15 hrs 26 mins"
+            "time": "15 hrs 29 mins"
         },
         {
             "language": "YAML",
-            "time": "310 hrs 24 mins"
+            "time": "312 hrs 55 mins"
         },
         {
             "language": "cfg",
@@ -193,11 +193,11 @@
         },
         {
             "language": "dosini",
-            "time": "32 hrs 45 mins"
+            "time": "32 hrs 57 mins"
         },
         {
             "language": "fish",
-            "time": "4 hrs 5 mins"
+            "time": "4 hrs 6 mins"
         },
         {
             "language": "ghostty",
@@ -237,7 +237,7 @@
         },
         {
             "language": "pamconf",
-            "time": "2 hrs 38 mins"
+            "time": "2 hrs 39 mins"
         },
         {
             "language": "readline",
@@ -245,7 +245,7 @@
         },
         {
             "language": "sh",
-            "time": "41 hrs 2 mins"
+            "time": "41 hrs 10 mins"
         },
         {
             "language": "sshconfig",
@@ -257,7 +257,7 @@
         },
         {
             "language": "tmux",
-            "time": "27 hrs 13 mins"
+            "time": "27 hrs 17 mins"
         }
     ]
 }

@@ -1,11 +1,127 @@
 {
-    "total_time": "3 hrs 28 mins",
-    "updated": false,
-    "elo": 99,
+    "total_time": "5,266 hrs 45 mins",
+    "updated": true,
+    "elo": 5362,
     "languages": [
         {
+            "language": "Bash",
+            "time": "30 hrs 25 mins"
+        },
+        {
+            "language": "Batchfile",
+            "time": "8 hrs 55 mins"
+        },
+        {
+            "language": "Binary",
+            "time": "324 hrs 19 mins"
+        },
+        {
+            "language": "Blade Template",
+            "time": "5 hrs 21 mins"
+        },
+        {
+            "language": "C",
+            "time": "6 hrs 6 mins"
+        },
+        {
+            "language": "C#",
+            "time": "571 hrs 42 mins"
+        },
+        {
+            "language": "C++",
+            "time": "3 hrs 34 mins"
+        },
+        {
+            "language": "CSS",
+            "time": "29 hrs 23 mins"
+        },
+        {
+            "language": "Docker",
+            "time": "32 hrs 32 mins"
+        },
+        {
+            "language": "Git Config",
+            "time": "6 hrs 1 min"
+        },
+        {
+            "language": "HTML",
+            "time": "16 hrs 59 mins"
+        },
+        {
+            "language": "JSON",
+            "time": "137 hrs 25 mins"
+        },
+        {
+            "language": "Java",
+            "time": "215 hrs 1 min"
+        },
+        {
+            "language": "Java Properties",
+            "time": "4 hrs 50 mins"
+        },
+        {
+            "language": "JavaScript",
+            "time": "302 hrs 28 mins"
+        },
+        {
+            "language": "Markdown",
+            "time": "352 hrs 27 mins"
+        },
+        {
+            "language": "PHP",
+            "time": "326 hrs 5 mins"
+        },
+        {
+            "language": "PowerShell",
+            "time": "2 hrs 50 mins"
+        },
+        {
+            "language": "Prisma",
+            "time": "6 hrs 6 mins"
+        },
+        {
+            "language": "Python",
+            "time": "50 hrs 29 mins"
+        },
+        {
+            "language": "SCSS",
+            "time": "28 hrs 45 mins"
+        },
+        {
+            "language": "SQL",
+            "time": "10 hrs 31 mins"
+        },
+        {
+            "language": "TSConfig",
+            "time": "7 hrs"
+        },
+        {
+            "language": "Text",
+            "time": "33 hrs 38 mins"
+        },
+        {
             "language": "TypeScript",
-            "time": "3 hrs 28 mins"
+            "time": "1,103 hrs 2 mins"
+        },
+        {
+            "language": "Vue",
+            "time": "357 hrs 2 mins"
+        },
+        {
+            "language": "Vue.js",
+            "time": "913 hrs 53 mins"
+        },
+        {
+            "language": "XAML",
+            "time": "194 hrs 15 mins"
+        },
+        {
+            "language": "XML",
+            "time": "14 hrs 19 mins"
+        },
+        {
+            "language": "YAML",
+            "time": "171 hrs 22 mins"
         }
     ]
 }

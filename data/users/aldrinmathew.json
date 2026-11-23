@@ -1,7 +1,7 @@
 {
-    "total_time": "5,321 hrs 20 mins",
-    "updated": false,
-    "elo": 5320,
+    "total_time": "5,322 hrs 2 mins",
+    "updated": true,
+    "elo": 5321,
     "languages": [
         {
             "language": "Assembly",
@@ -21,7 +21,7 @@
         },
         {
             "language": "C++",
-            "time": "3,220 hrs 7 mins"
+            "time": "3,220 hrs 23 mins"
         },
         {
             "language": "CMake",
@@ -41,7 +41,7 @@
         },
         {
             "language": "Emacs Lisp",
-            "time": "39 hrs 48 mins"
+            "time": "40 hrs 14 mins"
         },
         {
             "language": "GLSL",

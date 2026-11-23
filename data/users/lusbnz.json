@@ -1,15 +1,15 @@
 {
-    "total_time": "3,935 hrs 8 mins",
+    "total_time": "4,029 hrs 53 mins",
     "updated": true,
-    "elo": 3936,
+    "elo": 4030,
     "languages": [
         {
             "language": "Bash",
-            "time": "23 hrs 39 mins"
+            "time": "33 hrs 15 mins"
         },
         {
             "language": "CSS",
-            "time": "44 hrs 58 mins"
+            "time": "45 hrs 17 mins"
         },
         {
             "language": "Git Config",
@@ -17,19 +17,19 @@
         },
         {
             "language": "HTML",
-            "time": "9 hrs 44 mins"
+            "time": "13 hrs"
         },
         {
             "language": "HTTP Request",
-            "time": "25 hrs 33 mins"
+            "time": "25 hrs 38 mins"
         },
         {
             "language": "Image (svg)",
-            "time": "229 hrs 6 mins"
+            "time": "229 hrs 41 mins"
         },
         {
             "language": "JSON",
-            "time": "63 hrs 26 mins"
+            "time": "67 hrs 47 mins"
         },
         {
             "language": "Java",
@@ -37,27 +37,31 @@
         },
         {
             "language": "JavaScript",
-            "time": "1,786 hrs 55 mins"
+            "time": "1,795 hrs 47 mins"
         },
         {
             "language": "Markdown",
-            "time": "24 hrs 31 mins"
+            "time": "28 hrs 18 mins"
         },
         {
             "language": "Python",
-            "time": "35 hrs 27 mins"
+            "time": "35 hrs 59 mins"
         },
         {
             "language": "SCSS",
-            "time": "24 hrs 20 mins"
+            "time": "24 hrs 56 mins"
         },
         {
             "language": "Swift",
-            "time": "161 hrs 6 mins"
+            "time": "168 hrs 49 mins"
         },
         {
             "language": "TypeScript",
-            "time": "1,498 hrs 41 mins"
+            "time": "1,550 hrs 17 mins"
+        },
+        {
+            "language": "XML",
+            "time": "3 hrs 27 mins"
         }
     ]
 }

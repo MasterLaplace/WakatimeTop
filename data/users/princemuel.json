@@ -1,6 +1,11 @@
 {
-    "total_time": "0 mins",
+    "total_time": "13 hrs",
     "updated": true,
-    "elo": 66,
-    "languages": []
+    "elo": 79,
+    "languages": [
+        {
+            "language": "Rust",
+            "time": "13 hrs"
+        }
+    ]
 }

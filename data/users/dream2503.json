@@ -1,19 +1,19 @@
 {
-    "total_time": "2,224 hrs 2 mins",
+    "total_time": "2,281 hrs 4 mins",
     "updated": true,
-    "elo": 2225,
+    "elo": 2282,
     "languages": [
         {
             "language": "Bash",
-            "time": "21 hrs 17 mins"
+            "time": "21 hrs 34 mins"
         },
         {
             "language": "C",
-            "time": "213 hrs 49 mins"
+            "time": "213 hrs 57 mins"
         },
         {
             "language": "C++",
-            "time": "1,010 hrs 40 mins"
+            "time": "1,052 hrs 39 mins"
         },
         {
             "language": "C/C",
@@ -25,7 +25,11 @@
         },
         {
             "language": "CSV",
-            "time": "10 hrs 31 mins"
+            "time": "10 hrs 42 mins"
+        },
+        {
+            "language": "CSV/TSV",
+            "time": "2 hrs 39 mins"
         },
         {
             "language": "GitIgnore file",
@@ -37,11 +41,11 @@
         },
         {
             "language": "JSON",
-            "time": "5 hrs 45 mins"
+            "time": "5 hrs 58 mins"
         },
         {
             "language": "Java",
-            "time": "122 hrs 41 mins"
+            "time": "122 hrs 46 mins"
         },
         {
             "language": "JavaScript",
@@ -53,19 +57,23 @@
         },
         {
             "language": "Markdown",
-            "time": "5 hrs 15 mins"
+            "time": "5 hrs 17 mins"
         },
         {
             "language": "Python",
-            "time": "560 hrs 53 mins"
+            "time": "567 hrs 21 mins"
         },
         {
             "language": "SQL",
-            "time": "18 hrs 55 mins"
+            "time": "21 hrs 22 mins"
         },
         {
             "language": "SystemVerilog",
             "time": "12 hrs 31 mins"
+        },
+        {
+            "language": "TeX",
+            "time": "2 hrs 33 mins"
         },
         {
             "language": "Text",

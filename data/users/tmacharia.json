@@ -1,6 +1,31 @@
 {
-    "total_time": "0 mins",
+    "total_time": "51 hrs 31 mins",
     "updated": true,
-    "elo": 8,
-    "languages": []
+    "elo": 60,
+    "languages": [
+        {
+            "language": "JSON",
+            "time": "5 hrs 15 mins"
+        },
+        {
+            "language": "JavaScript",
+            "time": "19 hrs 53 mins"
+        },
+        {
+            "language": "Markdown",
+            "time": "13 hrs 46 mins"
+        },
+        {
+            "language": "Python",
+            "time": "3 hrs 24 mins"
+        },
+        {
+            "language": "SQL",
+            "time": "2 hrs 56 mins"
+        },
+        {
+            "language": "TypeScript",
+            "time": "6 hrs 17 mins"
+        }
+    ]
 }

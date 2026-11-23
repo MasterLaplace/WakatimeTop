@@ -1,6 +1,6 @@
 {
-    "total_time": "1,171 hrs 17 mins",
-    "updated": false,
+    "total_time": "1,095 hrs 1 mins",
+    "updated": true,
     "elo": 1172,
     "languages": [
         {
@@ -13,7 +13,7 @@
         },
         {
             "language": "C",
-            "time": "407 hrs 10 mins"
+            "time": "394 hrs 43 mins"
         },
         {
             "language": "C#",
@@ -37,7 +37,7 @@
         },
         {
             "language": "JSON",
-            "time": "5 hrs 13 mins"
+            "time": "4 hrs"
         },
         {
             "language": "JavaScript",
@@ -61,35 +61,31 @@
         },
         {
             "language": "Odin",
-            "time": "299 hrs 43 mins"
+            "time": "299 hrs 49 mins"
         },
         {
             "language": "PHP",
-            "time": "8 hrs 3 mins"
+            "time": "8 hrs 10 mins"
         },
         {
             "language": "Python",
-            "time": "42 hrs 46 mins"
+            "time": "42 hrs 19 mins"
         },
         {
             "language": "Rust",
-            "time": "237 hrs 4 mins"
+            "time": "190 hrs 8 mins"
         },
         {
             "language": "TOML",
-            "time": "4 hrs 19 mins"
+            "time": "4 hrs 9 mins"
         },
         {
             "language": "Text",
-            "time": "12 hrs 10 mins"
+            "time": "12 hrs 8 mins"
         },
         {
             "language": "Typst",
             "time": "8 hrs 27 mins"
-        },
-        {
-            "language": "WebGPU Shading Language",
-            "time": "15 hrs 14 mins"
         },
         {
             "language": "XML",

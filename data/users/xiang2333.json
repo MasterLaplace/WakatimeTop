@@ -1,23 +1,23 @@
 {
-    "total_time": "2,553 hrs 15 mins",
+    "total_time": "2,670 hrs 49 mins",
     "updated": true,
-    "elo": 2609,
+    "elo": 2726,
     "languages": [
         {
             "language": "Bash",
-            "time": "42 hrs 46 mins"
+            "time": "45 hrs 31 mins"
         },
         {
             "language": "Batchfile",
-            "time": "7 hrs 4 mins"
+            "time": "7 hrs 5 mins"
         },
         {
             "language": "C",
-            "time": "155 hrs"
+            "time": "166 hrs 11 mins"
         },
         {
             "language": "C++",
-            "time": "1,713 hrs 6 mins"
+            "time": "1,770 hrs 44 mins"
         },
         {
             "language": "C/C",
@@ -25,7 +25,7 @@
         },
         {
             "language": "CMake",
-            "time": "308 hrs 54 mins"
+            "time": "316 hrs 10 mins"
         },
         {
             "language": "CMakeLists.txt",
@@ -37,7 +37,7 @@
         },
         {
             "language": "Git Config",
-            "time": "4 hrs 58 mins"
+            "time": "5 hrs 4 mins"
         },
         {
             "language": "INI",
@@ -45,19 +45,23 @@
         },
         {
             "language": "JSON",
-            "time": "41 hrs 11 mins"
+            "time": "43 hrs 17 mins"
         },
         {
             "language": "Java",
-            "time": "7 hrs 32 mins"
+            "time": "8 hrs 53 mins"
+        },
+        {
+            "language": "JavaScript",
+            "time": "2 hrs 33 mins"
         },
         {
             "language": "Lua",
-            "time": "34 hrs 36 mins"
+            "time": "35 hrs 7 mins"
         },
         {
             "language": "Markdown",
-            "time": "32 hrs 15 mins"
+            "time": "38 hrs 42 mins"
         },
         {
             "language": "Mason",
@@ -65,23 +69,23 @@
         },
         {
             "language": "NSIS",
-            "time": "28 hrs 14 mins"
+            "time": "28 hrs 52 mins"
         },
         {
             "language": "Objective-C",
-            "time": "20 hrs 46 mins"
+            "time": "21 hrs 22 mins"
         },
         {
             "language": "PowerShell",
-            "time": "6 hrs 16 mins"
+            "time": "8 hrs 51 mins"
         },
         {
             "language": "Python",
-            "time": "15 hrs 27 mins"
+            "time": "32 hrs 43 mins"
         },
         {
             "language": "Shell",
-            "time": "12 hrs 53 mins"
+            "time": "13 hrs 26 mins"
         },
         {
             "language": "TOML",
@@ -89,23 +93,23 @@
         },
         {
             "language": "Text",
-            "time": "18 hrs 44 mins"
+            "time": "20 hrs 28 mins"
         },
         {
             "language": "TypeScript",
-            "time": "4 hrs 53 mins"
+            "time": "4 hrs 58 mins"
         },
         {
             "language": "XML",
-            "time": "13 hrs 40 mins"
+            "time": "15 hrs 45 mins"
         },
         {
             "language": "YAML",
-            "time": "7 hrs 7 mins"
+            "time": "7 hrs 13 mins"
         },
         {
             "language": "conf",
-            "time": "13 hrs 7 mins"
+            "time": "13 hrs 8 mins"
         },
         {
             "language": "fish",

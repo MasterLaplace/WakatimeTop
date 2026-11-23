@@ -1,15 +1,19 @@
 {
-    "total_time": "42 hrs 27 mins",
-    "updated": false,
+    "total_time": "27 hrs 2 mins",
+    "updated": true,
     "elo": 37,
     "languages": [
         {
+            "language": "Java",
+            "time": "3 hrs 17 mins"
+        },
+        {
             "language": "Kotlin",
-            "time": "36 hrs 47 mins"
+            "time": "17 hrs 48 mins"
         },
         {
             "language": "Markdown",
-            "time": "5 hrs 40 mins"
+            "time": "5 hrs 57 mins"
         }
     ]
 }

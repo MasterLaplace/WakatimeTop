@@ -1,31 +1,23 @@
 {
-    "total_time": "73 hrs 44 mins",
+    "total_time": "44 hrs 40 mins",
     "updated": true,
     "elo": 114,
     "languages": [
         {
-            "language": "Bash",
-            "time": "4 hrs 17 mins"
-        },
-        {
             "language": "C#",
-            "time": "11 hrs 2 mins"
+            "time": "4 hrs 55 mins"
         },
         {
             "language": "Diff",
             "time": "12 hrs 47 mins"
         },
         {
-            "language": "JSON",
-            "time": "4 hrs"
-        },
-        {
             "language": "Markdown",
-            "time": "25 hrs 59 mins"
+            "time": "15 hrs 26 mins"
         },
         {
             "language": "PowerShell",
-            "time": "15 hrs 39 mins"
+            "time": "11 hrs 32 mins"
         }
     ]
 }

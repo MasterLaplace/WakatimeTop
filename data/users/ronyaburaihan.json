@@ -1,19 +1,23 @@
 {
-    "total_time": "2,151 hrs 34 mins",
+    "total_time": "2,111 hrs 58 mins",
     "updated": true,
     "elo": 2180,
     "languages": [
+        {
+            "language": "Bash",
+            "time": "3 hrs 9 mins"
+        },
         {
             "language": "C#",
             "time": "7 hrs 57 mins"
         },
         {
             "language": "GitIgnore file",
-            "time": "4 hrs 9 mins"
+            "time": "4 hrs 1 min"
         },
         {
             "language": "HTML",
-            "time": "10 hrs 7 mins"
+            "time": "11 hrs 43 mins"
         },
         {
             "language": "HTTP Request",
@@ -21,47 +25,47 @@
         },
         {
             "language": "JSON",
-            "time": "29 hrs 46 mins"
+            "time": "28 hrs 18 mins"
         },
         {
             "language": "Java",
-            "time": "7 hrs 11 mins"
+            "time": "7 hrs"
         },
         {
             "language": "Java Properties",
-            "time": "11 hrs 9 mins"
+            "time": "11 hrs 50 mins"
         },
         {
             "language": "Kotlin",
-            "time": "1,635 hrs 12 mins"
+            "time": "1,542 hrs 5 mins"
         },
         {
             "language": "Markdown",
-            "time": "45 hrs 27 mins"
+            "time": "56 hrs 1 min"
         },
         {
             "language": "Prolog",
-            "time": "2 hrs 50 mins"
+            "time": "3 hrs 1 min"
         },
         {
             "language": "Properties",
-            "time": "4 hrs 42 mins"
+            "time": "4 hrs 16 mins"
         },
         {
             "language": "Python",
-            "time": "6 hrs 49 mins"
+            "time": "10 hrs 11 mins"
         },
         {
             "language": "Swift",
-            "time": "246 hrs 59 mins"
+            "time": "281 hrs 7 mins"
         },
         {
             "language": "TOML",
-            "time": "43 hrs 45 mins"
+            "time": "42 hrs 26 mins"
         },
         {
             "language": "Text",
-            "time": "7 hrs 22 mins"
+            "time": "8 hrs 37 mins"
         },
         {
             "language": "TypeScript",
@@ -69,19 +73,19 @@
         },
         {
             "language": "XCodeProjectFiles",
-            "time": "3 hrs 16 mins"
+            "time": "3 hrs 17 mins"
         },
         {
             "language": "XML",
-            "time": "62 hrs 56 mins"
+            "time": "62 hrs 58 mins"
         },
         {
             "language": "YAML",
-            "time": "5 hrs 53 mins"
+            "time": "7 hrs 49 mins"
         },
         {
             "language": "plist",
-            "time": "2 hrs 47 mins"
+            "time": "2 hrs 55 mins"
         },
         {
             "language": "textmate",

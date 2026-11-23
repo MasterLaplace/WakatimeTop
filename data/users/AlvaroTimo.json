@@ -1,7 +1,7 @@
 {
-    "total_time": "1,408 hrs 51 mins",
+    "total_time": "1,538 hrs 19 mins",
     "updated": true,
-    "elo": 1409,
+    "elo": 1539,
     "languages": [
         {
             "language": "AutoHotkey",
@@ -9,7 +9,7 @@
         },
         {
             "language": "Bash",
-            "time": "24 hrs 35 mins"
+            "time": "25 hrs 22 mins"
         },
         {
             "language": "C",
@@ -21,7 +21,7 @@
         },
         {
             "language": "CSS",
-            "time": "26 hrs 40 mins"
+            "time": "27 hrs 29 mins"
         },
         {
             "language": "CSV",
@@ -37,19 +37,19 @@
         },
         {
             "language": "Git Config",
-            "time": "6 hrs 51 mins"
+            "time": "6 hrs 55 mins"
         },
         {
             "language": "HTML",
-            "time": "47 hrs 28 mins"
+            "time": "48 hrs 7 mins"
         },
         {
             "language": "JSON",
-            "time": "22 hrs 59 mins"
+            "time": "24 hrs 55 mins"
         },
         {
             "language": "JavaScript",
-            "time": "133 hrs 42 mins"
+            "time": "140 hrs 41 mins"
         },
         {
             "language": "Kotlin",
@@ -61,23 +61,27 @@
         },
         {
             "language": "Markdown",
-            "time": "87 hrs 12 mins"
+            "time": "135 hrs 36 mins"
         },
         {
             "language": "Python",
-            "time": "498 hrs 51 mins"
+            "time": "552 hrs 26 mins"
+        },
+        {
+            "language": "Swift",
+            "time": "5 hrs 33 mins"
         },
         {
             "language": "TOML",
-            "time": "8 hrs 53 mins"
+            "time": "8 hrs 55 mins"
         },
         {
             "language": "Text",
-            "time": "39 hrs 45 mins"
+            "time": "41 hrs 28 mins"
         },
         {
             "language": "TypeScript",
-            "time": "52 hrs 53 mins"
+            "time": "57 hrs 58 mins"
         },
         {
             "language": "XML",
@@ -85,7 +89,7 @@
         },
         {
             "language": "YAML",
-            "time": "16 hrs 15 mins"
+            "time": "20 hrs 7 mins"
         }
     ]
 }

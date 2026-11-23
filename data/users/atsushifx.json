@@ -1,19 +1,23 @@
 {
-    "total_time": "29 hrs 16 mins",
+    "total_time": "55 hrs 48 mins",
     "updated": true,
-    "elo": 89,
+    "elo": 115,
     "languages": [
         {
             "language": "Bash",
-            "time": "3 hrs 36 mins"
+            "time": "4 hrs 11 mins"
         },
         {
             "language": "Git",
-            "time": "7 hrs 1 min"
+            "time": "13 hrs 14 mins"
         },
         {
             "language": "Markdown",
-            "time": "18 hrs 39 mins"
+            "time": "34 hrs 34 mins"
+        },
+        {
+            "language": "YAML",
+            "time": "3 hrs 49 mins"
         }
     ]
 }

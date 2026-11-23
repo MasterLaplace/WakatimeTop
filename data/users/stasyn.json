@@ -1,11 +1,15 @@
 {
-    "total_time": "5 hrs 30 mins",
+    "total_time": "10 hrs 43 mins",
     "updated": true,
-    "elo": 138,
+    "elo": 143,
     "languages": [
         {
             "language": "Shell Script",
             "time": "5 hrs 30 mins"
+        },
+        {
+            "language": "TypeScript",
+            "time": "5 hrs 13 mins"
         }
     ]
 }

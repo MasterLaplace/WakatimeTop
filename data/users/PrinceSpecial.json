@@ -1,6 +1,15 @@
 {
-    "total_time": "0 mins",
-    "updated": false,
-    "elo": 0,
-    "languages": []
+    "total_time": "10 hrs 15 mins",
+    "updated": true,
+    "elo": 11,
+    "languages": [
+        {
+            "language": "JavaScript",
+            "time": "4 hrs 55 mins"
+        },
+        {
+            "language": "Vue",
+            "time": "5 hrs 20 mins"
+        }
+    ]
 }

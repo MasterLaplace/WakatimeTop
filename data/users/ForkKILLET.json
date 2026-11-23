@@ -1,15 +1,27 @@
 {
-    "total_time": "11 hrs 53 mins",
+    "total_time": "24 hrs 26 mins",
     "updated": true,
-    "elo": 161,
+    "elo": 174,
     "languages": [
         {
             "language": "JavaScript",
-            "time": "7 hrs 31 mins"
+            "time": "9 hrs 46 mins"
         },
         {
-            "language": "Typst",
-            "time": "4 hrs 22 mins"
+            "language": "Lean4",
+            "time": "4 hrs 9 mins"
+        },
+        {
+            "language": "Markdown",
+            "time": "5 hrs 10 mins"
+        },
+        {
+            "language": "Nix",
+            "time": "2 hrs 33 mins"
+        },
+        {
+            "language": "Python",
+            "time": "2 hrs 48 mins"
         }
     ]
 }

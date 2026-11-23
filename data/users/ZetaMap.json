@@ -1,7 +1,7 @@
 {
-    "total_time": "2,199 hrs 29 mins",
+    "total_time": "2,307 hrs 32 mins",
     "updated": true,
-    "elo": 2200,
+    "elo": 2308,
     "languages": [
         {
             "language": "Ada",
@@ -9,11 +9,11 @@
         },
         {
             "language": "Bash",
-            "time": "51 hrs 34 mins"
+            "time": "60 hrs 3 mins"
         },
         {
             "language": "C",
-            "time": "102 hrs 31 mins"
+            "time": "103 hrs 9 mins"
         },
         {
             "language": "C++",
@@ -29,11 +29,11 @@
         },
         {
             "language": "Groovy",
-            "time": "71 hrs"
+            "time": "72 hrs 21 mins"
         },
         {
             "language": "HTML",
-            "time": "4 hrs 33 mins"
+            "time": "4 hrs 34 mins"
         },
         {
             "language": "JSON",
@@ -41,11 +41,11 @@
         },
         {
             "language": "Java",
-            "time": "1,710 hrs 58 mins"
+            "time": "1,770 hrs 42 mins"
         },
         {
             "language": "Java Properties",
-            "time": "30 hrs 25 mins"
+            "time": "30 hrs 39 mins"
         },
         {
             "language": "Kotlin",
@@ -57,19 +57,23 @@
         },
         {
             "language": "Makefile",
-            "time": "5 hrs 1 min"
+            "time": "5 hrs 5 mins"
         },
         {
             "language": "Markdown",
-            "time": "55 hrs 24 mins"
+            "time": "62 hrs 19 mins"
         },
         {
             "language": "PHP",
             "time": "13 hrs 38 mins"
         },
         {
+            "language": "PowerShell",
+            "time": "3 hrs 1 min"
+        },
+        {
             "language": "Python",
-            "time": "15 hrs 1 min"
+            "time": "39 hrs 10 mins"
         },
         {
             "language": "SQL",
@@ -81,7 +85,7 @@
         },
         {
             "language": "Text",
-            "time": "5 hrs 1 min"
+            "time": "8 hrs 6 mins"
         },
         {
             "language": "VHDL",
@@ -89,7 +93,7 @@
         },
         {
             "language": "YAML",
-            "time": "19 hrs 20 mins"
+            "time": "19 hrs 42 mins"
         }
     ]
 }

@@ -1,0 +1,91 @@
+{
+    "total_time": "2,596 hrs 50 mins",
+    "updated": true,
+    "elo": 2597,
+    "languages": [
+        {
+            "language": "Bash",
+            "time": "94 hrs 52 mins"
+        },
+        {
+            "language": "C++",
+            "time": "38 hrs 1 min"
+        },
+        {
+            "language": "CSV",
+            "time": "12 hrs 19 mins"
+        },
+        {
+            "language": "Diff",
+            "time": "5 hrs 58 mins"
+        },
+        {
+            "language": "Docker",
+            "time": "74 hrs 45 mins"
+        },
+        {
+            "language": "GDScript3",
+            "time": "4 hrs 12 mins"
+        },
+        {
+            "language": "Git Config",
+            "time": "9 hrs 3 mins"
+        },
+        {
+            "language": "Go",
+            "time": "70 hrs 14 mins"
+        },
+        {
+            "language": "HTML",
+            "time": "6 hrs 41 mins"
+        },
+        {
+            "language": "INI",
+            "time": "3 hrs 52 mins"
+        },
+        {
+            "language": "JSON",
+            "time": "39 hrs 5 mins"
+        },
+        {
+            "language": "Makefile",
+            "time": "43 hrs 13 mins"
+        },
+        {
+            "language": "Markdown",
+            "time": "142 hrs 24 mins"
+        },
+        {
+            "language": "Protocol Buffer",
+            "time": "3 hrs 40 mins"
+        },
+        {
+            "language": "Protocol Buffer Text Format",
+            "time": "3 hrs 40 mins"
+        },
+        {
+            "language": "Python",
+            "time": "1,547 hrs 2 mins"
+        },
+        {
+            "language": "SSH Config",
+            "time": "3 hrs 27 mins"
+        },
+        {
+            "language": "TOML",
+            "time": "53 hrs 32 mins"
+        },
+        {
+            "language": "TeX",
+            "time": "132 hrs 21 mins"
+        },
+        {
+            "language": "Text",
+            "time": "44 hrs 22 mins"
+        },
+        {
+            "language": "YAML",
+            "time": "264 hrs 7 mins"
+        }
+    ]
+}

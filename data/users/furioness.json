@@ -1,7 +1,7 @@
 {
-    "total_time": "3,270 hrs 41 mins",
+    "total_time": "3,444 hrs 39 mins",
     "updated": true,
-    "elo": 3271,
+    "elo": 3445,
     "languages": [
         {
             "language": ".env file",
@@ -13,11 +13,11 @@
         },
         {
             "language": "Bash",
-            "time": "59 hrs 6 mins"
+            "time": "59 hrs 52 mins"
         },
         {
             "language": "C",
-            "time": "34 hrs 43 mins"
+            "time": "34 hrs 48 mins"
         },
         {
             "language": "C++",
@@ -37,7 +37,7 @@
         },
         {
             "language": "GDB",
-            "time": "3 hrs 58 mins"
+            "time": "7 hrs 8 mins"
         },
         {
             "language": "Git Config",
@@ -57,11 +57,11 @@
         },
         {
             "language": "JSON",
-            "time": "38 hrs 18 mins"
+            "time": "38 hrs 40 mins"
         },
         {
             "language": "Java",
-            "time": "2 hrs 33 mins"
+            "time": "4 hrs 4 mins"
         },
         {
             "language": "JavaScript",
@@ -77,7 +77,7 @@
         },
         {
             "language": "Markdown",
-            "time": "264 hrs 7 mins"
+            "time": "340 hrs 21 mins"
         },
         {
             "language": "Nginx Configuration",
@@ -97,7 +97,7 @@
         },
         {
             "language": "Python",
-            "time": "1,348 hrs 23 mins"
+            "time": "1,419 hrs 32 mins"
         },
         {
             "language": "Rust",
@@ -113,11 +113,11 @@
         },
         {
             "language": "TOML",
-            "time": "14 hrs 38 mins"
+            "time": "14 hrs 56 mins"
         },
         {
             "language": "TSV",
-            "time": "4 hrs 34 mins"
+            "time": "6 hrs 12 mins"
         },
         {
             "language": "Terraform",
@@ -125,7 +125,7 @@
         },
         {
             "language": "Text",
-            "time": "45 hrs 38 mins"
+            "time": "64 hrs 23 mins"
         },
         {
             "language": "TypeScript",

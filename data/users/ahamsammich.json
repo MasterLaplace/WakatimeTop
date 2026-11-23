@@ -1,5 +1,5 @@
 {
-    "total_time": "1,047 hrs 40 mins",
+    "total_time": "765 hrs 34 mins",
     "updated": true,
     "elo": 2027,
     "languages": [
@@ -9,11 +9,7 @@
         },
         {
             "language": "Bash",
-            "time": "24 hrs 18 mins"
-        },
-        {
-            "language": "CSS",
-            "time": "3 hrs 13 mins"
+            "time": "23 hrs 50 mins"
         },
         {
             "language": "Docker",
@@ -21,19 +17,19 @@
         },
         {
             "language": "Git Config",
-            "time": "3 hrs 33 mins"
+            "time": "2 hrs 55 mins"
         },
         {
             "language": "JSON",
-            "time": "49 hrs 4 mins"
+            "time": "38 hrs 38 mins"
         },
         {
             "language": "JavaScript",
-            "time": "17 hrs 49 mins"
+            "time": "10 hrs 17 mins"
         },
         {
             "language": "Markdown",
-            "time": "189 hrs 17 mins"
+            "time": "176 hrs 36 mins"
         },
         {
             "language": "Python",
@@ -41,7 +37,7 @@
         },
         {
             "language": "SQL",
-            "time": "32 hrs 44 mins"
+            "time": "28 hrs 59 mins"
         },
         {
             "language": "TOML",
@@ -49,19 +45,19 @@
         },
         {
             "language": "Text",
-            "time": "8 hrs 2 mins"
+            "time": "8 hrs 3 mins"
         },
         {
             "language": "TypeScript",
-            "time": "592 hrs 26 mins"
+            "time": "409 hrs 57 mins"
         },
         {
             "language": "Vue.js",
-            "time": "83 hrs 32 mins"
+            "time": "23 hrs 24 mins"
         },
         {
             "language": "YAML",
-            "time": "13 hrs 51 mins"
+            "time": "13 hrs 4 mins"
         }
     ]
 }

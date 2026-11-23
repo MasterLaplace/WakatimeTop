@@ -1,5 +1,5 @@
 {
-    "total_time": "65 hrs 24 mins",
+    "total_time": "49 hrs 29 mins",
     "updated": true,
     "elo": 141,
     "languages": [
@@ -9,7 +9,7 @@
         },
         {
             "language": "Dart",
-            "time": "36 hrs 27 mins"
+            "time": "11 hrs 52 mins"
         },
         {
             "language": "Kotlin",
@@ -17,15 +17,19 @@
         },
         {
             "language": "Markdown",
-            "time": "14 hrs 34 mins"
+            "time": "13 hrs 45 mins"
+        },
+        {
+            "language": "Rust",
+            "time": "6 hrs 41 mins"
         },
         {
             "language": "Swift",
-            "time": "3 hrs 52 mins"
+            "time": "5 hrs 54 mins"
         },
         {
             "language": "TypeScript",
-            "time": "2 hrs 59 mins"
+            "time": "3 hrs 45 mins"
         }
     ]
 }

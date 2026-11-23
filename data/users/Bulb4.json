@@ -1,27 +1,31 @@
 {
-    "total_time": "3,782 hrs 7 mins",
+    "total_time": "3,911 hrs 59 mins",
     "updated": true,
-    "elo": 3783,
+    "elo": 3912,
     "languages": [
         {
+            "language": "Bash",
+            "time": "5 hrs 24 mins"
+        },
+        {
             "language": "Batchfile",
-            "time": "302 hrs 58 mins"
+            "time": "303 hrs 44 mins"
         },
         {
             "language": "C",
-            "time": "62 hrs 7 mins"
+            "time": "62 hrs 32 mins"
         },
         {
             "language": "C++",
-            "time": "2,280 hrs 59 mins"
+            "time": "2,309 hrs 42 mins"
         },
         {
             "language": "CMake",
-            "time": "12 hrs 15 mins"
+            "time": "12 hrs 47 mins"
         },
         {
             "language": "CSS",
-            "time": "3 hrs 11 mins"
+            "time": "3 hrs 16 mins"
         },
         {
             "language": "GDScript",
@@ -33,11 +37,11 @@
         },
         {
             "language": "Git Config",
-            "time": "6 hrs 38 mins"
+            "time": "6 hrs 39 mins"
         },
         {
             "language": "Go",
-            "time": "84 hrs 21 mins"
+            "time": "93 hrs 4 mins"
         },
         {
             "language": "HTML",
@@ -45,7 +49,7 @@
         },
         {
             "language": "IDA",
-            "time": "6 hrs 25 mins"
+            "time": "7 hrs 36 mins"
         },
         {
             "language": "INI",
@@ -57,19 +61,19 @@
         },
         {
             "language": "JSON",
-            "time": "56 hrs 55 mins"
+            "time": "57 hrs 50 mins"
         },
         {
             "language": "JavaScript",
-            "time": "41 hrs 2 mins"
+            "time": "48 hrs 50 mins"
         },
         {
             "language": "Markdown",
-            "time": "97 hrs 11 mins"
+            "time": "137 hrs 46 mins"
         },
         {
             "language": "Objective-C",
-            "time": "31 hrs 30 mins"
+            "time": "31 hrs 37 mins"
         },
         {
             "language": "PHP",
@@ -77,19 +81,19 @@
         },
         {
             "language": "PowerShell",
-            "time": "79 hrs 13 mins"
+            "time": "86 hrs 51 mins"
         },
         {
             "language": "Protocol Buffer",
-            "time": "4 hrs 49 mins"
+            "time": "4 hrs 56 mins"
         },
         {
             "language": "Python",
-            "time": "27 hrs 3 mins"
+            "time": "39 hrs 32 mins"
         },
         {
             "language": "Text",
-            "time": "105 hrs 34 mins"
+            "time": "109 hrs 22 mins"
         },
         {
             "language": "Todotxt",
@@ -97,7 +101,7 @@
         },
         {
             "language": "TypeScript",
-            "time": "503 hrs 55 mins"
+            "time": "514 hrs 30 mins"
         },
         {
             "language": "XML",

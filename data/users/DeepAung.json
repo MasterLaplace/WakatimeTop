@@ -1,16 +1,8 @@
 {
-    "total_time": "28 hrs 6 mins",
+    "total_time": "9 hrs 36 mins",
     "updated": true,
     "elo": 92,
     "languages": [
-        {
-            "language": "Go",
-            "time": "3 hrs 3 mins"
-        },
-        {
-            "language": "Markdown",
-            "time": "11 hrs 46 mins"
-        },
         {
             "language": "Rust",
             "time": "5 hrs 56 mins"
@@ -18,10 +10,6 @@
         {
             "language": "V",
             "time": "3 hrs 40 mins"
-        },
-        {
-            "language": "YAML",
-            "time": "3 hrs 41 mins"
         }
     ]
 }

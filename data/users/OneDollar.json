@@ -1,15 +1,19 @@
 {
-    "total_time": "5,715 hrs 24 mins",
-    "updated": false,
-    "elo": 5714,
+    "total_time": "5,869 hrs 21 mins",
+    "updated": true,
+    "elo": 5868,
     "languages": [
         {
             "language": "Bash",
-            "time": "19 hrs 50 mins"
+            "time": "22 hrs 1 min"
+        },
+        {
+            "language": "C++",
+            "time": "2 hrs 58 mins"
         },
         {
             "language": "CSS",
-            "time": "22 hrs 15 mins"
+            "time": "23 hrs 55 mins"
         },
         {
             "language": "CoffeeScript",
@@ -21,7 +25,7 @@
         },
         {
             "language": "Fork",
-            "time": "25 hrs 43 mins"
+            "time": "51 hrs 38 mins"
         },
         {
             "language": "GitIgnore file",
@@ -41,23 +45,23 @@
         },
         {
             "language": "HTML",
-            "time": "112 hrs 33 mins"
+            "time": "115 hrs 27 mins"
         },
         {
             "language": "INI",
-            "time": "2 hrs 53 mins"
+            "time": "3 hrs 21 mins"
         },
         {
             "language": "Image (svg)",
-            "time": "7 hrs 52 mins"
+            "time": "8 hrs"
         },
         {
             "language": "JSON",
-            "time": "33 hrs 6 mins"
+            "time": "33 hrs 20 mins"
         },
         {
             "language": "Java",
-            "time": "3,132 hrs 45 mins"
+            "time": "3,139 hrs 17 mins"
         },
         {
             "language": "Java Properties",
@@ -69,11 +73,11 @@
         },
         {
             "language": "JavaScript",
-            "time": "76 hrs 5 mins"
+            "time": "87 hrs 19 mins"
         },
         {
             "language": "Markdown",
-            "time": "204 hrs 39 mins"
+            "time": "247 hrs 42 mins"
         },
         {
             "language": "Properties",
@@ -81,15 +85,23 @@
         },
         {
             "language": "Python",
-            "time": "23 hrs 40 mins"
+            "time": "46 hrs 3 mins"
+        },
+        {
+            "language": "Rust",
+            "time": "4 hrs 59 mins"
         },
         {
             "language": "SQL",
-            "time": "33 hrs 24 mins"
+            "time": "33 hrs 56 mins"
         },
         {
             "language": "Scala",
             "time": "8 hrs 58 mins"
+        },
+        {
+            "language": "Shell Script",
+            "time": "6 hrs 11 mins"
         },
         {
             "language": "Stylus",
@@ -97,19 +109,19 @@
         },
         {
             "language": "TOML",
-            "time": "37 hrs 32 mins"
+            "time": "47 hrs 52 mins"
         },
         {
             "language": "Text",
-            "time": "49 hrs 33 mins"
+            "time": "53 hrs 40 mins"
         },
         {
             "language": "TypeScript",
-            "time": "63 hrs 42 mins"
+            "time": "67 hrs 26 mins"
         },
         {
             "language": "Vue",
-            "time": "84 hrs 31 mins"
+            "time": "86 hrs 46 mins"
         },
         {
             "language": "Vue.js",
@@ -121,7 +133,7 @@
         },
         {
             "language": "YAML",
-            "time": "385 hrs 48 mins"
+            "time": "387 hrs 57 mins"
         },
         {
             "language": "textmate",

@@ -1,35 +1,39 @@
 {
-    "total_time": "2,728 hrs 35 mins",
+    "total_time": "3,045 hrs 58 mins",
     "updated": true,
-    "elo": 2729,
+    "elo": 3046,
     "languages": [
         {
             "language": "Bash",
-            "time": "42 hrs 55 mins"
+            "time": "49 hrs 27 mins"
         },
         {
             "language": "CSS",
-            "time": "2 hrs 52 mins"
+            "time": "5 hrs 3 mins"
+        },
+        {
+            "language": "Diff",
+            "time": "3 hrs 4 mins"
         },
         {
             "language": "Docker",
-            "time": "13 hrs 9 mins"
+            "time": "13 hrs 11 mins"
         },
         {
             "language": "HTML",
-            "time": "104 hrs 27 mins"
+            "time": "105 hrs 44 mins"
         },
         {
             "language": "JSON",
-            "time": "59 hrs 56 mins"
+            "time": "64 hrs 21 mins"
         },
         {
             "language": "JavaScript",
-            "time": "76 hrs 49 mins"
+            "time": "87 hrs 9 mins"
         },
         {
             "language": "Markdown",
-            "time": "615 hrs 44 mins"
+            "time": "724 hrs 14 mins"
         },
         {
             "language": "PHP",
@@ -37,39 +41,43 @@
         },
         {
             "language": "Prisma",
-            "time": "2 hrs 54 mins"
+            "time": "3 hrs 16 mins"
         },
         {
             "language": "Python",
-            "time": "18 hrs 18 mins"
+            "time": "21 hrs 36 mins"
         },
         {
             "language": "Rust",
-            "time": "15 hrs 22 mins"
+            "time": "16 hrs 8 mins"
         },
         {
             "language": "SCSS",
             "time": "50 hrs 15 mins"
         },
         {
+            "language": "SQL",
+            "time": "4 hrs 29 mins"
+        },
+        {
             "language": "Swift",
-            "time": "90 hrs 54 mins"
+            "time": "104 hrs 25 mins"
         },
         {
             "language": "Terraform",
-            "time": "4 hrs 57 mins"
+            "time": "5 hrs 9 mins"
         },
         {
             "language": "Text",
-            "time": "9 hrs 20 mins"
+            "time": "13 hrs 38 mins"
         },
         {
             "language": "TypeScript",
-            "time": "1,573 hrs"
+            "time": "1,723 hrs 56 mins"
         },
         {
             "language": "YAML",
-            "time": "30 hrs 31 mins"
+            "time": "33 hrs 41 mins"
         }
     ]
 }

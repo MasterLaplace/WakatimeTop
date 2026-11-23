@@ -1,19 +1,19 @@
 {
-    "total_time": "8,660 hrs 8 mins",
+    "total_time": "8,747 hrs 11 mins",
     "updated": true,
-    "elo": 8661,
+    "elo": 8748,
     "languages": [
         {
             "language": ".env file",
-            "time": "45 hrs 53 mins"
+            "time": "46 hrs 1 min"
         },
         {
             "language": "BAML",
-            "time": "15 hrs 51 mins"
+            "time": "16 hrs 2 mins"
         },
         {
             "language": "Bash",
-            "time": "145 hrs 15 mins"
+            "time": "149 hrs 13 mins"
         },
         {
             "language": "Blade Template",
@@ -25,19 +25,19 @@
         },
         {
             "language": "C#",
-            "time": "290 hrs 22 mins"
+            "time": "302 hrs 27 mins"
         },
         {
             "language": "C++",
-            "time": "23 hrs 30 mins"
+            "time": "24 hrs 14 mins"
         },
         {
             "language": "CSS",
-            "time": "16 hrs 40 mins"
+            "time": "16 hrs 44 mins"
         },
         {
             "language": "CSV",
-            "time": "11 hrs 50 mins"
+            "time": "12 hrs 4 mins"
         },
         {
             "language": "CSV/TSV",
@@ -53,15 +53,15 @@
         },
         {
             "language": "Docker",
-            "time": "77 hrs 34 mins"
+            "time": "79 hrs 22 mins"
         },
         {
             "language": "EditorConfig",
-            "time": "5 hrs 4 mins"
+            "time": "5 hrs 5 mins"
         },
         {
             "language": "Fork",
-            "time": "37 hrs 11 mins"
+            "time": "41 hrs 48 mins"
         },
         {
             "language": "GLSL",
@@ -69,11 +69,11 @@
         },
         {
             "language": "Git Config",
-            "time": "4 hrs 38 mins"
+            "time": "4 hrs 40 mins"
         },
         {
             "language": "GitIgnore file",
-            "time": "17 hrs 57 mins"
+            "time": "18 hrs 27 mins"
         },
         {
             "language": "Go",
@@ -85,19 +85,19 @@
         },
         {
             "language": "Groff",
-            "time": "6 hrs 37 mins"
+            "time": "6 hrs 39 mins"
         },
         {
             "language": "HCL",
-            "time": "42 hrs 18 mins"
+            "time": "44 hrs 29 mins"
         },
         {
             "language": "HTML",
-            "time": "165 hrs 34 mins"
+            "time": "165 hrs 55 mins"
         },
         {
             "language": "HTTP Request",
-            "time": "30 hrs 22 mins"
+            "time": "30 hrs 23 mins"
         },
         {
             "language": "Haskell",
@@ -105,31 +105,31 @@
         },
         {
             "language": "IDEA_MODULE",
-            "time": "13 hrs 23 mins"
+            "time": "13 hrs 35 mins"
         },
         {
             "language": "INI",
-            "time": "15 hrs"
+            "time": "15 hrs 30 mins"
         },
         {
             "language": "Image (svg)",
-            "time": "6 hrs 49 mins"
+            "time": "7 hrs 8 mins"
         },
         {
             "language": "Io",
-            "time": "4 hrs"
+            "time": "4 hrs 20 mins"
         },
         {
             "language": "JSON",
-            "time": "279 hrs 29 mins"
+            "time": "281 hrs 57 mins"
         },
         {
             "language": "JSON-lines",
-            "time": "3 hrs 11 mins"
+            "time": "3 hrs 18 mins"
         },
         {
             "language": "JSON5",
-            "time": "7 hrs 52 mins"
+            "time": "8 hrs"
         },
         {
             "language": "Java",
@@ -137,11 +137,11 @@
         },
         {
             "language": "JavaScript",
-            "time": "421 hrs 29 mins"
+            "time": "421 hrs 39 mins"
         },
         {
             "language": "Log",
-            "time": "25 hrs 39 mins"
+            "time": "25 hrs 40 mins"
         },
         {
             "language": "MDX",
@@ -149,11 +149,11 @@
         },
         {
             "language": "Markdown",
-            "time": "218 hrs 14 mins"
+            "time": "222 hrs 52 mins"
         },
         {
             "language": "Nix",
-            "time": "55 hrs 52 mins"
+            "time": "59 hrs 28 mins"
         },
         {
             "language": "OpenFGA Model File",
@@ -161,11 +161,11 @@
         },
         {
             "language": "PHP",
-            "time": "1,593 hrs 47 mins"
+            "time": "1,594 hrs 15 mins"
         },
         {
             "language": "Python",
-            "time": "1,586 hrs 23 mins"
+            "time": "1,595 hrs 33 mins"
         },
         {
             "language": "R",
@@ -177,7 +177,7 @@
         },
         {
             "language": "SQL",
-            "time": "126 hrs 22 mins"
+            "time": "126 hrs 27 mins"
         },
         {
             "language": "Shell",
@@ -185,7 +185,7 @@
         },
         {
             "language": "Shell Script",
-            "time": "42 hrs 39 mins"
+            "time": "43 hrs 5 mins"
         },
         {
             "language": "Smarty",
@@ -197,7 +197,7 @@
         },
         {
             "language": "TOML",
-            "time": "44 hrs 11 mins"
+            "time": "45 hrs 54 mins"
         },
         {
             "language": "TSConfig",
@@ -205,15 +205,15 @@
         },
         {
             "language": "Terraform",
-            "time": "321 hrs 39 mins"
+            "time": "321 hrs 44 mins"
         },
         {
             "language": "Text",
-            "time": "134 hrs 40 mins"
+            "time": "135 hrs 44 mins"
         },
         {
             "language": "TypeScript",
-            "time": "431 hrs 8 mins"
+            "time": "446 hrs 9 mins"
         },
         {
             "language": "Vue.js",
@@ -221,19 +221,19 @@
         },
         {
             "language": "XML",
-            "time": "94 hrs 2 mins"
+            "time": "96 hrs 10 mins"
         },
         {
             "language": "YAML",
-            "time": "480 hrs 56 mins"
+            "time": "488 hrs 33 mins"
         },
         {
             "language": "newLISP",
-            "time": "33 hrs 12 mins"
+            "time": "42 hrs 52 mins"
         },
         {
             "language": "textmate",
-            "time": "9 hrs 34 mins"
+            "time": "9 hrs 44 mins"
         }
     ]
 }
