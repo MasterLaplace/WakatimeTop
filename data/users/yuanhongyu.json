@@ -1,7 +1,7 @@
 {
-    "total_time": "20 hrs 38 mins",
+    "total_time": "28 hrs 13 mins",
     "updated": true,
-    "elo": 144,
+    "elo": 152,
     "languages": [
         {
             "language": "0",
@@ -9,11 +9,19 @@
         },
         {
             "language": "Fork",
-            "time": "6 hrs 31 mins"
+            "time": "8 hrs 53 mins"
+        },
+        {
+            "language": "JavaScript",
+            "time": "9 hrs 23 mins"
         },
         {
             "language": "Python",
-            "time": "11 hrs 3 mins"
+            "time": "3 hrs 11 mins"
+        },
+        {
+            "language": "TeX",
+            "time": "3 hrs 42 mins"
         }
     ]
 }

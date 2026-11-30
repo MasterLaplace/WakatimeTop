@@ -1,15 +1,15 @@
 {
-    "total_time": "330 hrs 47 mins",
+    "total_time": "314 hrs 19 mins",
     "updated": true,
     "elo": 1406,
     "languages": [
         {
             "language": "Bash",
-            "time": "9 hrs 19 mins"
+            "time": "9 hrs 40 mins"
         },
         {
             "language": "C#",
-            "time": "69 hrs 46 mins"
+            "time": "70 hrs 53 mins"
         },
         {
             "language": "C++",
@@ -21,15 +21,15 @@
         },
         {
             "language": "HTTP Request",
-            "time": "39 hrs 37 mins"
+            "time": "34 hrs 52 mins"
         },
         {
             "language": "JSON",
-            "time": "33 hrs 2 mins"
+            "time": "32 hrs 44 mins"
         },
         {
             "language": "Markdown",
-            "time": "34 hrs 15 mins"
+            "time": "34 hrs 34 mins"
         },
         {
             "language": "Org",
@@ -37,23 +37,19 @@
         },
         {
             "language": "Terraform",
-            "time": "20 hrs 34 mins"
-        },
-        {
-            "language": "Text",
-            "time": "2 hrs 32 mins"
+            "time": "21 hrs 13 mins"
         },
         {
             "language": "TypeScript",
-            "time": "89 hrs 57 mins"
+            "time": "78 hrs 17 mins"
         },
         {
             "language": "XML",
-            "time": "6 hrs 9 mins"
+            "time": "6 hrs 10 mins"
         },
         {
             "language": "YAML",
-            "time": "7 hrs 8 mins"
+            "time": "7 hrs 28 mins"
         }
     ]
 }

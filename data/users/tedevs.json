@@ -1,7 +1,7 @@
 {
-    "total_time": "2,963 hrs 44 mins",
+    "total_time": "2,990 hrs 56 mins",
     "updated": true,
-    "elo": 2964,
+    "elo": 2991,
     "languages": [
         {
             "language": "Astro",
@@ -20,6 +20,10 @@
             "time": "49 hrs 19 mins"
         },
         {
+            "language": "Dart",
+            "time": "2 hrs 40 mins"
+        },
+        {
             "language": "Git Config",
             "time": "3 hrs 57 mins"
         },
@@ -29,7 +33,7 @@
         },
         {
             "language": "JSON",
-            "time": "88 hrs 52 mins"
+            "time": "92 hrs 39 mins"
         },
         {
             "language": "JavaScript",
@@ -41,7 +45,7 @@
         },
         {
             "language": "Markdown",
-            "time": "56 hrs 59 mins"
+            "time": "57 hrs 56 mins"
         },
         {
             "language": "PHP",
@@ -49,15 +53,15 @@
         },
         {
             "language": "SQL",
-            "time": "181 hrs 49 mins"
+            "time": "183 hrs 33 mins"
         },
         {
             "language": "TypeScript",
-            "time": "504 hrs 53 mins"
+            "time": "511 hrs 46 mins"
         },
         {
             "language": "Vue",
-            "time": "526 hrs 1 min"
+            "time": "537 hrs 12 mins"
         },
         {
             "language": "Vue.js",

@@ -1,19 +1,19 @@
 {
-    "total_time": "50 hrs 34 mins",
+    "total_time": "61 hrs 39 mins",
     "updated": true,
-    "elo": 51,
+    "elo": 62,
     "languages": [
         {
             "language": "Dart",
-            "time": "37 hrs 47 mins"
+            "time": "49 hrs 12 mins"
+        },
+        {
+            "language": "HTML",
+            "time": "2 hrs 39 mins"
         },
         {
             "language": "Markdown",
-            "time": "9 hrs 28 mins"
-        },
-        {
-            "language": "Python",
-            "time": "3 hrs 19 mins"
+            "time": "9 hrs 48 mins"
         }
     ]
 }

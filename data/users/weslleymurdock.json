@@ -1,31 +1,15 @@
 {
-    "total_time": "53 hrs 31 mins",
+    "total_time": "16 hrs 53 mins",
     "updated": true,
     "elo": 130,
     "languages": [
         {
-            "language": "Bash",
-            "time": "6 hrs 28 mins"
-        },
-        {
             "language": "C#",
-            "time": "11 hrs 34 mins"
+            "time": "3 hrs 41 mins"
         },
         {
             "language": "CSHTML",
             "time": "3 hrs 51 mins"
-        },
-        {
-            "language": "JSON",
-            "time": "3 hrs 23 mins"
-        },
-        {
-            "language": "Markdown",
-            "time": "3 hrs 21 mins"
-        },
-        {
-            "language": "PowerShell",
-            "time": "10 hrs 27 mins"
         },
         {
             "language": "Razor",
@@ -34,10 +18,6 @@
         {
             "language": "SCSS",
             "time": "5 hrs 1 min"
-        },
-        {
-            "language": "XML",
-            "time": "5 hrs 6 mins"
         }
     ]
 }

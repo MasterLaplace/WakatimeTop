@@ -1,11 +1,11 @@
 {
-    "total_time": "26 hrs 27 mins",
+    "total_time": "15 hrs 55 mins",
     "updated": true,
     "elo": 82,
     "languages": [
         {
             "language": "Dart",
-            "time": "6 hrs 2 mins"
+            "time": "3 hrs 39 mins"
         },
         {
             "language": "JHipster JDL",
@@ -13,19 +13,11 @@
         },
         {
             "language": "Java",
-            "time": "3 hrs 58 mins"
-        },
-        {
-            "language": "Markdown",
-            "time": "2 hrs 42 mins"
+            "time": "2 hrs 48 mins"
         },
         {
             "language": "PHP",
             "time": "5 hrs 57 mins"
-        },
-        {
-            "language": "TypeScript",
-            "time": "4 hrs 17 mins"
         }
     ]
 }

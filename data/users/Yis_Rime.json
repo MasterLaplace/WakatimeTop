@@ -1,7 +1,7 @@
 {
-    "total_time": "2,221 hrs 33 mins",
+    "total_time": "2,239 hrs 3 mins",
     "updated": true,
-    "elo": 2222,
+    "elo": 2240,
     "languages": [
         {
             "language": "AutoHotkey",
@@ -9,15 +9,19 @@
         },
         {
             "language": "Bash",
-            "time": "13 hrs 22 mins"
+            "time": "13 hrs 32 mins"
         },
         {
             "language": "C#",
             "time": "22 hrs 7 mins"
         },
         {
+            "language": "C++",
+            "time": "3 hrs 35 mins"
+        },
+        {
             "language": "CSS",
-            "time": "7 hrs 45 mins"
+            "time": "7 hrs 48 mins"
         },
         {
             "language": "Dart",
@@ -29,7 +33,7 @@
         },
         {
             "language": "Go",
-            "time": "130 hrs 57 mins"
+            "time": "131 hrs"
         },
         {
             "language": "HTML",
@@ -41,19 +45,19 @@
         },
         {
             "language": "Image (png)",
-            "time": "3 hrs 24 mins"
+            "time": "4 hrs 21 mins"
         },
         {
             "language": "JSON",
-            "time": "168 hrs 10 mins"
+            "time": "168 hrs 14 mins"
         },
         {
             "language": "Java",
-            "time": "4 hrs 33 mins"
+            "time": "4 hrs 34 mins"
         },
         {
             "language": "JavaScript",
-            "time": "172 hrs 33 mins"
+            "time": "172 hrs 42 mins"
         },
         {
             "language": "Kotlin",
@@ -61,15 +65,15 @@
         },
         {
             "language": "Markdown",
-            "time": "179 hrs 14 mins"
+            "time": "184 hrs 10 mins"
         },
         {
             "language": "PowerShell",
-            "time": "4 hrs 23 mins"
+            "time": "4 hrs 35 mins"
         },
         {
             "language": "Python",
-            "time": "90 hrs 47 mins"
+            "time": "95 hrs 48 mins"
         },
         {
             "language": "Rust",
@@ -85,11 +89,11 @@
         },
         {
             "language": "Text",
-            "time": "17 hrs 40 mins"
+            "time": "17 hrs 45 mins"
         },
         {
             "language": "TypeScript",
-            "time": "705 hrs 30 mins"
+            "time": "707 hrs 44 mins"
         },
         {
             "language": "Vue",

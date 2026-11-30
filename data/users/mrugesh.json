@@ -1,23 +1,23 @@
 {
-    "total_time": "3,853 hrs 26 mins",
+    "total_time": "3,884 hrs 31 mins",
     "updated": true,
-    "elo": 3854,
+    "elo": 3885,
     "languages": [
         {
             "language": "Astro",
-            "time": "31 hrs 12 mins"
+            "time": "31 hrs 14 mins"
         },
         {
             "language": "Bash",
-            "time": "106 hrs 42 mins"
+            "time": "107 hrs 56 mins"
         },
         {
             "language": "CSS",
-            "time": "19 hrs 42 mins"
+            "time": "19 hrs 43 mins"
         },
         {
             "language": "Caddyfile",
-            "time": "3 hrs 15 mins"
+            "time": "3 hrs 16 mins"
         },
         {
             "language": "Dart",
@@ -29,7 +29,7 @@
         },
         {
             "language": "Docker",
-            "time": "8 hrs 28 mins"
+            "time": "8 hrs 30 mins"
         },
         {
             "language": "Git Config",
@@ -45,7 +45,7 @@
         },
         {
             "language": "HTML",
-            "time": "20 hrs 30 mins"
+            "time": "20 hrs 40 mins"
         },
         {
             "language": "INI",
@@ -53,11 +53,11 @@
         },
         {
             "language": "JSON",
-            "time": "111 hrs 57 mins"
+            "time": "112 hrs 11 mins"
         },
         {
             "language": "JavaScript",
-            "time": "126 hrs 32 mins"
+            "time": "126 hrs 44 mins"
         },
         {
             "language": "Jinja2",
@@ -65,7 +65,7 @@
         },
         {
             "language": "Lua",
-            "time": "7 hrs 4 mins"
+            "time": "7 hrs 24 mins"
         },
         {
             "language": "MDX",
@@ -77,11 +77,11 @@
         },
         {
             "language": "Markdown",
-            "time": "481 hrs 49 mins"
+            "time": "503 hrs 54 mins"
         },
         {
             "language": "Python",
-            "time": "33 hrs 18 mins"
+            "time": "33 hrs 19 mins"
         },
         {
             "language": "Rust",
@@ -97,7 +97,7 @@
         },
         {
             "language": "TOML",
-            "time": "14 hrs 19 mins"
+            "time": "14 hrs 20 mins"
         },
         {
             "language": "TSConfig",
@@ -105,23 +105,23 @@
         },
         {
             "language": "Terraform",
-            "time": "122 hrs 15 mins"
+            "time": "122 hrs 17 mins"
         },
         {
             "language": "Text",
-            "time": "51 hrs 5 mins"
+            "time": "51 hrs 42 mins"
         },
         {
             "language": "TypeScript",
-            "time": "390 hrs 27 mins"
+            "time": "395 hrs 25 mins"
         },
         {
             "language": "YAML",
-            "time": "270 hrs 14 mins"
+            "time": "270 hrs 59 mins"
         },
         {
             "language": "sh",
-            "time": "1,843 hrs 48 mins"
+            "time": "1,844 hrs 8 mins"
         }
     ]
 }

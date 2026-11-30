@@ -1,27 +1,87 @@
 {
-    "total_time": "70 hrs 4 mins",
+    "total_time": "2,948 hrs 21 mins",
     "updated": true,
-    "elo": 71,
+    "elo": 2949,
     "languages": [
         {
+            "language": "Astro",
+            "time": "46 hrs 27 mins"
+        },
+        {
             "language": "Bash",
-            "time": "4 hrs 59 mins"
+            "time": "22 hrs 2 mins"
+        },
+        {
+            "language": "CSS",
+            "time": "208 hrs 8 mins"
+        },
+        {
+            "language": "Canva Design",
+            "time": "4 hrs"
+        },
+        {
+            "language": "Git Config",
+            "time": "3 hrs 54 mins"
         },
         {
             "language": "Go",
-            "time": "14 hrs 21 mins"
+            "time": "76 hrs 5 mins"
+        },
+        {
+            "language": "HTML",
+            "time": "321 hrs 3 mins"
+        },
+        {
+            "language": "Image (svg)",
+            "time": "2 hrs 35 mins"
+        },
+        {
+            "language": "JSON",
+            "time": "39 hrs 34 mins"
         },
         {
             "language": "JavaScript",
-            "time": "5 hrs 49 mins"
+            "time": "920 hrs 26 mins"
         },
         {
             "language": "Markdown",
-            "time": "26 hrs 29 mins"
+            "time": "150 hrs 47 mins"
+        },
+        {
+            "language": "PHP",
+            "time": "5 hrs 30 mins"
+        },
+        {
+            "language": "Python",
+            "time": "7 hrs 27 mins"
+        },
+        {
+            "language": "SCSS",
+            "time": "69 hrs 50 mins"
+        },
+        {
+            "language": "SQL",
+            "time": "24 hrs 34 mins"
+        },
+        {
+            "language": "TSConfig",
+            "time": "5 hrs 18 mins"
+        },
+        {
+            "language": "Text",
+            "time": "33 hrs 40 mins"
         },
         {
             "language": "TypeScript",
-            "time": "18 hrs 26 mins"
+            "time": "354 hrs 48 mins"
+        },
+        {
+            "language": "Vue.js",
+            "time": "646 hrs 21 mins"
+        },
+        {
+            "language": "YAML",
+            "time": "5 hrs 52 mins"
         }
     ]
 }

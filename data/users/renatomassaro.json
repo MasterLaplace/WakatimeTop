@@ -1,7 +1,7 @@
 {
-    "total_time": "4,221 hrs 34 mins",
+    "total_time": "4,251 hrs 15 mins",
     "updated": true,
-    "elo": 4222,
+    "elo": 4252,
     "languages": [
         {
             "language": "Bash",
@@ -25,7 +25,7 @@
         },
         {
             "language": "Elixir",
-            "time": "2,520 hrs 35 mins"
+            "time": "2,528 hrs 51 mins"
         },
         {
             "language": "Elm",
@@ -40,8 +40,12 @@
             "time": "44 hrs 34 mins"
         },
         {
+            "language": "HCL",
+            "time": "2 hrs 36 mins"
+        },
+        {
             "language": "HTML",
-            "time": "8 hrs 34 mins"
+            "time": "8 hrs 38 mins"
         },
         {
             "language": "HTML+EEX",
@@ -49,15 +53,15 @@
         },
         {
             "language": "JSON",
-            "time": "36 hrs 56 mins"
+            "time": "37 hrs 9 mins"
         },
         {
             "language": "JavaScript",
-            "time": "120 hrs 57 mins"
+            "time": "122 hrs 19 mins"
         },
         {
             "language": "Markdown",
-            "time": "857 hrs 2 mins"
+            "time": "871 hrs 34 mins"
         },
         {
             "language": "PHP",
@@ -65,7 +69,7 @@
         },
         {
             "language": "Python",
-            "time": "41 hrs 59 mins"
+            "time": "43 hrs 32 mins"
         },
         {
             "language": "Rust",
@@ -77,15 +81,15 @@
         },
         {
             "language": "SQL",
-            "time": "24 hrs 26 mins"
+            "time": "24 hrs 28 mins"
         },
         {
             "language": "Terraform",
-            "time": "16 hrs"
+            "time": "16 hrs 53 mins"
         },
         {
             "language": "Text",
-            "time": "4 hrs 28 mins"
+            "time": "4 hrs 31 mins"
         },
         {
             "language": "TypeScript",
@@ -93,7 +97,7 @@
         },
         {
             "language": "YAML",
-            "time": "68 hrs 50 mins"
+            "time": "68 hrs 57 mins"
         }
     ]
 }

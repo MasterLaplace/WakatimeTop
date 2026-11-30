@@ -1,5 +1,5 @@
 {
-    "total_time": "86 hrs 24 mins",
+    "total_time": "74 hrs 58 mins",
     "updated": true,
     "elo": 6149,
     "languages": [
@@ -17,23 +17,19 @@
         },
         {
             "language": "Java",
-            "time": "5 hrs 13 mins"
+            "time": "11 hrs 20 mins"
+        },
+        {
+            "language": "JavaScript",
+            "time": "3 hrs 16 mins"
         },
         {
             "language": "Kotlin",
-            "time": "33 hrs 21 mins"
-        },
-        {
-            "language": "Kotlin Template Engine File",
-            "time": "2 hrs 30 mins"
+            "time": "17 hrs 45 mins"
         },
         {
             "language": "Pug",
             "time": "5 hrs 7 mins"
-        },
-        {
-            "language": "Rust",
-            "time": "2 hrs 43 mins"
         }
     ]
 }

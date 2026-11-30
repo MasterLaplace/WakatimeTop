@@ -1,7 +1,7 @@
 {
-    "total_time": "11 hrs 25 mins",
+    "total_time": "15 hrs 42 mins",
     "updated": true,
-    "elo": 24,
+    "elo": 28,
     "languages": [
         {
             "language": "Python",
@@ -10,6 +10,10 @@
         {
             "language": "Svelte",
             "time": "4 hrs 50 mins"
+        },
+        {
+            "language": "Terraform",
+            "time": "4 hrs 17 mins"
         }
     ]
 }

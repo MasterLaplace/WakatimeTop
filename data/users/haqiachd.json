@@ -1,7 +1,7 @@
 {
-    "total_time": "2,238 hrs 22 mins",
-    "updated": false,
-    "elo": 2233,
+    "total_time": "2,240 hrs 53 mins",
+    "updated": true,
+    "elo": 2235,
     "languages": [
         {
             "language": "Bash",
@@ -26,6 +26,10 @@
         {
             "language": "JSON",
             "time": "53 hrs 57 mins"
+        },
+        {
+            "language": "Kotlin",
+            "time": "2 hrs 31 mins"
         },
         {
             "language": "Markdown",

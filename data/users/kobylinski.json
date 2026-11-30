@@ -1,39 +1,27 @@
 {
-    "total_time": "70 hrs 50 mins",
+    "total_time": "67 hrs 4 mins",
     "updated": true,
     "elo": 119,
     "languages": [
         {
-            "language": "JSON",
-            "time": "2 hrs 47 mins"
-        },
-        {
-            "language": "JavaScript",
-            "time": "3 hrs 47 mins"
+            "language": "Fork",
+            "time": "14 hrs 31 mins"
         },
         {
             "language": "Markdown",
-            "time": "33 hrs 46 mins"
+            "time": "25 hrs 1 min"
         },
         {
             "language": "PHP",
-            "time": "4 hrs 14 mins"
+            "time": "10 hrs 48 mins"
         },
         {
             "language": "Python",
-            "time": "6 hrs 17 mins"
-        },
-        {
-            "language": "Rust",
-            "time": "4 hrs 33 mins"
-        },
-        {
-            "language": "Svelte",
-            "time": "5 hrs 7 mins"
+            "time": "7 hrs 56 mins"
         },
         {
             "language": "TypeScript",
-            "time": "10 hrs 19 mins"
+            "time": "8 hrs 48 mins"
         }
     ]
 }

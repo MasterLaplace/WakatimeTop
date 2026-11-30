@@ -1,6 +1,27 @@
 {
-    "total_time": "0 mins",
-    "updated": false,
-    "elo": 187,
-    "languages": []
+    "total_time": "32 hrs 44 mins",
+    "updated": true,
+    "elo": 220,
+    "languages": [
+        {
+            "language": "HTML",
+            "time": "7 hrs 32 mins"
+        },
+        {
+            "language": "JavaScript",
+            "time": "12 hrs 51 mins"
+        },
+        {
+            "language": "Markdown",
+            "time": "4 hrs 54 mins"
+        },
+        {
+            "language": "Python",
+            "time": "2 hrs 33 mins"
+        },
+        {
+            "language": "Rust",
+            "time": "4 hrs 54 mins"
+        }
+    ]
 }

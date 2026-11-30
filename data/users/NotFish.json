@@ -1,7 +1,7 @@
 {
-    "total_time": "1,981 hrs 55 mins",
+    "total_time": "1,986 hrs 40 mins",
     "updated": true,
-    "elo": 1982,
+    "elo": 1987,
     "languages": [
         {
             "language": "Assembly",
@@ -13,11 +13,11 @@
         },
         {
             "language": "C",
-            "time": "68 hrs 25 mins"
+            "time": "71 hrs 36 mins"
         },
         {
             "language": "C++",
-            "time": "204 hrs 21 mins"
+            "time": "204 hrs 54 mins"
         },
         {
             "language": "CMake",
@@ -61,7 +61,7 @@
         },
         {
             "language": "Markdown",
-            "time": "42 hrs 40 mins"
+            "time": "43 hrs 8 mins"
         },
         {
             "language": "Nix",
@@ -81,7 +81,7 @@
         },
         {
             "language": "TeX",
-            "time": "116 hrs 30 mins"
+            "time": "117 hrs 2 mins"
         },
         {
             "language": "Text",
@@ -105,7 +105,7 @@
         },
         {
             "language": "shell script",
-            "time": "2 hrs 57 mins"
+            "time": "2 hrs 58 mins"
         }
     ]
 }

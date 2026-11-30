@@ -1,19 +1,23 @@
 {
-    "total_time": "343 hrs 20 mins",
+    "total_time": "340 hrs 24 mins",
     "updated": true,
     "elo": 2409,
     "languages": [
         {
             "language": ".env file",
-            "time": "11 hrs 35 mins"
+            "time": "10 hrs 53 mins"
         },
         {
             "language": "Bash",
-            "time": "13 hrs 38 mins"
+            "time": "11 hrs 43 mins"
+        },
+        {
+            "language": "HTML",
+            "time": "3 hrs 6 mins"
         },
         {
             "language": "JSON",
-            "time": "24 hrs 52 mins"
+            "time": "25 hrs 4 mins"
         },
         {
             "language": "JavaScript",
@@ -21,19 +25,19 @@
         },
         {
             "language": "Jupyter",
-            "time": "7 hrs 25 mins"
+            "time": "5 hrs 43 mins"
         },
         {
             "language": "Markdown",
-            "time": "43 hrs 33 mins"
+            "time": "46 hrs 13 mins"
         },
         {
             "language": "Python",
-            "time": "121 hrs 46 mins"
+            "time": "119 hrs 2 mins"
         },
         {
             "language": "SQL",
-            "time": "8 hrs 5 mins"
+            "time": "7 hrs 39 mins"
         },
         {
             "language": "Svelte",
@@ -41,15 +45,11 @@
         },
         {
             "language": "Text",
-            "time": "4 hrs 40 mins"
+            "time": "5 hrs 26 mins"
         },
         {
             "language": "TypeScript",
-            "time": "93 hrs 31 mins"
-        },
-        {
-            "language": "YAML",
-            "time": "2 hrs 37 mins"
+            "time": "93 hrs 57 mins"
         },
         {
             "language": "textmate",

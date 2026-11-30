@@ -1,15 +1,11 @@
 {
-    "total_time": "8 hrs 13 mins",
-    "updated": false,
-    "elo": 98,
+    "total_time": "12 hrs 42 mins",
+    "updated": true,
+    "elo": 102,
     "languages": [
         {
-            "language": "Dart",
-            "time": "5 hrs 22 mins"
-        },
-        {
-            "language": "SQL",
-            "time": "2 hrs 51 mins"
+            "language": "TypeScript",
+            "time": "12 hrs 42 mins"
         }
     ]
 }

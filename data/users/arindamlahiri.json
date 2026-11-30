@@ -1,6 +1,15 @@
 {
-    "total_time": "0 mins",
-    "updated": false,
-    "elo": 0,
-    "languages": []
+    "total_time": "25 hrs 55 mins",
+    "updated": true,
+    "elo": 26,
+    "languages": [
+        {
+            "language": "Markdown",
+            "time": "19 hrs 56 mins"
+        },
+        {
+            "language": "Text",
+            "time": "5 hrs 59 mins"
+        }
+    ]
 }

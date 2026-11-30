@@ -1,11 +1,15 @@
 {
-    "total_time": "3 hrs 13 mins",
+    "total_time": "20 hrs 4 mins",
     "updated": true,
-    "elo": 4,
+    "elo": 21,
     "languages": [
         {
             "language": "C#",
             "time": "3 hrs 13 mins"
+        },
+        {
+            "language": "GDScript3",
+            "time": "16 hrs 51 mins"
         }
     ]
 }

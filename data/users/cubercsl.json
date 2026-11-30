@@ -1,6 +1,15 @@
 {
-    "total_time": "0 mins",
+    "total_time": "6 hrs 47 mins",
     "updated": true,
-    "elo": 27,
-    "languages": []
+    "elo": 34,
+    "languages": [
+        {
+            "language": "Astro",
+            "time": "2 hrs 40 mins"
+        },
+        {
+            "language": "TypeScript",
+            "time": "4 hrs 7 mins"
+        }
+    ]
 }

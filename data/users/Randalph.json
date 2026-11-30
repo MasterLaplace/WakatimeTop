@@ -1,11 +1,19 @@
 {
-    "total_time": "68 hrs 27 mins",
+    "total_time": "66 hrs 35 mins",
     "updated": true,
     "elo": 121,
     "languages": [
         {
+            "language": "CMake",
+            "time": "5 hrs"
+        },
+        {
             "language": "Markdown",
-            "time": "68 hrs 27 mins"
+            "time": "59 hrs 2 mins"
+        },
+        {
+            "language": "TOML",
+            "time": "2 hrs 33 mins"
         }
     ]
 }

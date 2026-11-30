@@ -1,11 +1,11 @@
 {
-    "total_time": "4,609 hrs 7 mins",
+    "total_time": "4,722 hrs 55 mins",
     "updated": true,
-    "elo": 4592,
+    "elo": 4705,
     "languages": [
         {
             "language": "Bash",
-            "time": "37 hrs 55 mins"
+            "time": "39 hrs 7 mins"
         },
         {
             "language": "Blade Template",
@@ -13,11 +13,15 @@
         },
         {
             "language": "C",
-            "time": "454 hrs 28 mins"
+            "time": "454 hrs 40 mins"
         },
         {
             "language": "CSS",
             "time": "11 hrs 39 mins"
+        },
+        {
+            "language": "Cheetah",
+            "time": "4 hrs 54 mins"
         },
         {
             "language": "Clarity",
@@ -41,7 +45,7 @@
         },
         {
             "language": "Go",
-            "time": "183 hrs 4 mins"
+            "time": "257 hrs 59 mins"
         },
         {
             "language": "HTML",
@@ -49,11 +53,11 @@
         },
         {
             "language": "JSON",
-            "time": "56 hrs 17 mins"
+            "time": "57 hrs"
         },
         {
             "language": "JavaScript",
-            "time": "29 hrs 58 mins"
+            "time": "30 hrs 10 mins"
         },
         {
             "language": "Kotlin",
@@ -61,15 +65,15 @@
         },
         {
             "language": "Lua",
-            "time": "30 hrs 45 mins"
+            "time": "30 hrs 51 mins"
         },
         {
             "language": "Makefile",
-            "time": "3 hrs 10 mins"
+            "time": "3 hrs 13 mins"
         },
         {
             "language": "Markdown",
-            "time": "495 hrs 55 mins"
+            "time": "510 hrs 30 mins"
         },
         {
             "language": "Move",
@@ -85,7 +89,7 @@
         },
         {
             "language": "Python",
-            "time": "35 hrs 16 mins"
+            "time": "41 hrs 21 mins"
         },
         {
             "language": "Ruby",
@@ -93,11 +97,11 @@
         },
         {
             "language": "Rust",
-            "time": "1,320 hrs 43 mins"
+            "time": "1,321 hrs 21 mins"
         },
         {
             "language": "SQL",
-            "time": "39 hrs 15 mins"
+            "time": "39 hrs 56 mins"
         },
         {
             "language": "SSH Config",
@@ -113,19 +117,19 @@
         },
         {
             "language": "TOML",
-            "time": "52 hrs 10 mins"
+            "time": "53 hrs 36 mins"
         },
         {
             "language": "Text",
-            "time": "49 hrs 15 mins"
+            "time": "50 hrs 28 mins"
         },
         {
             "language": "TypeScript",
-            "time": "487 hrs 54 mins"
+            "time": "494 hrs 31 mins"
         },
         {
             "language": "YAML",
-            "time": "151 hrs 33 mins"
+            "time": "151 hrs 49 mins"
         },
         {
             "language": "gitignore",

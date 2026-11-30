@@ -1,15 +1,19 @@
 {
-    "total_time": "18 hrs 19 mins",
+    "total_time": "17 hrs 17 mins",
     "updated": true,
     "elo": 130,
     "languages": [
         {
+            "language": "Bash",
+            "time": "4 hrs 8 mins"
+        },
+        {
             "language": "Markdown",
-            "time": "5 hrs 26 mins"
+            "time": "5 hrs 6 mins"
         },
         {
             "language": "TypeScript",
-            "time": "12 hrs 53 mins"
+            "time": "8 hrs 3 mins"
         }
     ]
 }

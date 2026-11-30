@@ -1,11 +1,11 @@
 {
-    "total_time": "2,289 hrs 18 mins",
+    "total_time": "2,316 hrs 52 mins",
     "updated": true,
-    "elo": 2290,
+    "elo": 2317,
     "languages": [
         {
             "language": "Bash",
-            "time": "108 hrs 18 mins"
+            "time": "109 hrs 51 mins"
         },
         {
             "language": "C",
@@ -21,7 +21,7 @@
         },
         {
             "language": "Cheetah",
-            "time": "36 hrs 48 mins"
+            "time": "39 hrs 47 mins"
         },
         {
             "language": "Git Config",
@@ -33,11 +33,11 @@
         },
         {
             "language": "HTML",
-            "time": "27 hrs 10 mins"
+            "time": "27 hrs 22 mins"
         },
         {
             "language": "JSON",
-            "time": "35 hrs 19 mins"
+            "time": "35 hrs 31 mins"
         },
         {
             "language": "Java",
@@ -57,7 +57,7 @@
         },
         {
             "language": "Markdown",
-            "time": "270 hrs 23 mins"
+            "time": "274 hrs 34 mins"
         },
         {
             "language": "OpenEdge ABL",
@@ -65,7 +65,7 @@
         },
         {
             "language": "Python",
-            "time": "722 hrs 56 mins"
+            "time": "733 hrs 59 mins"
         },
         {
             "language": "Rust",
@@ -81,7 +81,7 @@
         },
         {
             "language": "TOML",
-            "time": "19 hrs 36 mins"
+            "time": "22 hrs 4 mins"
         },
         {
             "language": "TeX",
@@ -97,11 +97,15 @@
         },
         {
             "language": "XML",
-            "time": "4 hrs 40 mins"
+            "time": "4 hrs 51 mins"
         },
         {
             "language": "YAML",
-            "time": "72 hrs 25 mins"
+            "time": "74 hrs 13 mins"
+        },
+        {
+            "language": "fish",
+            "time": "2 hrs 57 mins"
         },
         {
             "language": "sh",

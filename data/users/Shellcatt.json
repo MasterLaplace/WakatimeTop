@@ -1,15 +1,23 @@
 {
-    "total_time": "13 hrs",
+    "total_time": "25 hrs 37 mins",
     "updated": true,
-    "elo": 97,
+    "elo": 110,
     "languages": [
         {
-            "language": "HTML",
-            "time": "3 hrs 12 mins"
+            "language": "Bash",
+            "time": "3 hrs 19 mins"
+        },
+        {
+            "language": "Docker",
+            "time": "7 hrs 31 mins"
+        },
+        {
+            "language": "Makefile",
+            "time": "5 hrs 23 mins"
         },
         {
             "language": "TypeScript",
-            "time": "9 hrs 48 mins"
+            "time": "9 hrs 24 mins"
         }
     ]
 }

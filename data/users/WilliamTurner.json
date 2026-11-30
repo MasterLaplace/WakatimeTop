@@ -1,19 +1,19 @@
 {
-    "total_time": "23 hrs 38 mins",
+    "total_time": "28 hrs 2 mins",
     "updated": true,
-    "elo": 29,
+    "elo": 34,
     "languages": [
         {
             "language": "Python",
-            "time": "5 hrs 21 mins"
+            "time": "5 hrs 47 mins"
         },
         {
             "language": "Rust",
-            "time": "15 hrs 24 mins"
+            "time": "19 hrs 1 min"
         },
         {
-            "language": "TOML",
-            "time": "2 hrs 53 mins"
+            "language": "YAML",
+            "time": "3 hrs 14 mins"
         }
     ]
 }

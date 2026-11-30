@@ -1,11 +1,11 @@
 {
-    "total_time": "5,613 hrs 7 mins",
+    "total_time": "5,632 hrs 41 mins",
     "updated": true,
-    "elo": 5614,
+    "elo": 5633,
     "languages": [
         {
             "language": "Astro",
-            "time": "121 hrs 21 mins"
+            "time": "121 hrs 34 mins"
         },
         {
             "language": "Bash",
@@ -29,7 +29,7 @@
         },
         {
             "language": "C++",
-            "time": "1,329 hrs 15 mins"
+            "time": "1,331 hrs 45 mins"
         },
         {
             "language": "C/C",
@@ -41,7 +41,7 @@
         },
         {
             "language": "CSS",
-            "time": "33 hrs 2 mins"
+            "time": "33 hrs 3 mins"
         },
         {
             "language": "Dart",
@@ -93,7 +93,7 @@
         },
         {
             "language": "JSON",
-            "time": "90 hrs 13 mins"
+            "time": "90 hrs 24 mins"
         },
         {
             "language": "Java",
@@ -101,7 +101,7 @@
         },
         {
             "language": "JavaScript",
-            "time": "269 hrs 52 mins"
+            "time": "270 hrs 22 mins"
         },
         {
             "language": "Kotlin",
@@ -117,7 +117,7 @@
         },
         {
             "language": "Markdown",
-            "time": "567 hrs 4 mins"
+            "time": "570 hrs 40 mins"
         },
         {
             "language": "Objective-C",
@@ -145,7 +145,7 @@
         },
         {
             "language": "Python",
-            "time": "863 hrs 57 mins"
+            "time": "870 hrs 36 mins"
         },
         {
             "language": "Rust",
@@ -173,7 +173,7 @@
         },
         {
             "language": "TSConfig",
-            "time": "3 hrs 46 mins"
+            "time": "3 hrs 55 mins"
         },
         {
             "language": "Text",
@@ -181,7 +181,11 @@
         },
         {
             "language": "TypeScript",
-            "time": "547 hrs 57 mins"
+            "time": "548 hrs 9 mins"
+        },
+        {
+            "language": "Typst",
+            "time": "5 hrs 33 mins"
         },
         {
             "language": "Vue.js",

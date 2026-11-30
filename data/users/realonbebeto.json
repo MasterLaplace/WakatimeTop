@@ -1,11 +1,15 @@
 {
-    "total_time": "34 hrs 1 mins",
+    "total_time": "43 hrs 40 mins",
     "updated": true,
-    "elo": 120,
+    "elo": 129,
     "languages": [
         {
             "language": "Rust",
-            "time": "34 hrs 1 min"
+            "time": "40 hrs 7 mins"
+        },
+        {
+            "language": "SQL",
+            "time": "3 hrs 33 mins"
         }
     ]
 }

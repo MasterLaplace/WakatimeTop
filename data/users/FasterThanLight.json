@@ -1,11 +1,11 @@
 {
-    "total_time": "4,770 hrs 57 mins",
+    "total_time": "4,833 hrs 22 mins",
     "updated": true,
-    "elo": 4771,
+    "elo": 4834,
     "languages": [
         {
             "language": "Bash",
-            "time": "2 hrs 39 mins"
+            "time": "2 hrs 44 mins"
         },
         {
             "language": "C",
@@ -13,15 +13,23 @@
         },
         {
             "language": "C#",
-            "time": "78 hrs 12 mins"
+            "time": "82 hrs 3 mins"
+        },
+        {
+            "language": "C++",
+            "time": "3 hrs 40 mins"
+        },
+        {
+            "language": "CMake",
+            "time": "2 hrs 32 mins"
         },
         {
             "language": "CSS",
-            "time": "9 hrs 19 mins"
+            "time": "9 hrs 25 mins"
         },
         {
             "language": "Git Config",
-            "time": "4 hrs 15 mins"
+            "time": "4 hrs 30 mins"
         },
         {
             "language": "GitIgnore file",
@@ -29,7 +37,7 @@
         },
         {
             "language": "HTML",
-            "time": "8 hrs 18 mins"
+            "time": "9 hrs 35 mins"
         },
         {
             "language": "INI",
@@ -37,27 +45,27 @@
         },
         {
             "language": "JSON",
-            "time": "78 hrs 10 mins"
+            "time": "81 hrs 41 mins"
         },
         {
             "language": "JavaScript",
-            "time": "59 hrs 11 mins"
+            "time": "59 hrs 59 mins"
         },
         {
             "language": "Markdown",
-            "time": "149 hrs 1 min"
+            "time": "159 hrs 40 mins"
         },
         {
             "language": "PowerShell",
-            "time": "4 hrs 58 mins"
+            "time": "5 hrs 29 mins"
         },
         {
             "language": "Python",
-            "time": "4,049 hrs 53 mins"
+            "time": "4,066 hrs 32 mins"
         },
         {
             "language": "QML",
-            "time": "14 hrs 17 mins"
+            "time": "14 hrs 20 mins"
         },
         {
             "language": "Qt Style Sheets file",
@@ -77,35 +85,35 @@
         },
         {
             "language": "SQL",
-            "time": "9 hrs 22 mins"
+            "time": "11 hrs 31 mins"
         },
         {
             "language": "TOML",
-            "time": "14 hrs"
+            "time": "14 hrs 2 mins"
         },
         {
             "language": "Text",
-            "time": "43 hrs 32 mins"
+            "time": "44 hrs 49 mins"
         },
         {
             "language": "TypeScript",
-            "time": "52 hrs 38 mins"
+            "time": "59 hrs 55 mins"
         },
         {
             "language": "Vue",
-            "time": "41 hrs 51 mins"
+            "time": "47 hrs"
         },
         {
             "language": "XAML",
-            "time": "6 hrs 10 mins"
+            "time": "6 hrs 30 mins"
         },
         {
             "language": "XML",
-            "time": "19 hrs 21 mins"
+            "time": "21 hrs 33 mins"
         },
         {
             "language": "YAML",
-            "time": "15 hrs 26 mins"
+            "time": "15 hrs 28 mins"
         },
         {
             "language": "textmate",

@@ -1,7 +1,7 @@
 {
-    "total_time": "3,415 hrs 44 mins",
-    "updated": false,
-    "elo": 3406,
+    "total_time": "3,433 hrs 2 mins",
+    "updated": true,
+    "elo": 3424,
     "languages": [
         {
             "language": "Assembly",
@@ -9,7 +9,7 @@
         },
         {
             "language": "Astro",
-            "time": "30 hrs 31 mins"
+            "time": "31 hrs 27 mins"
         },
         {
             "language": "Bash",
@@ -41,15 +41,19 @@
         },
         {
             "language": "JSON",
-            "time": "58 hrs 38 mins"
+            "time": "59 hrs 43 mins"
         },
         {
             "language": "JavaScript",
-            "time": "524 hrs 56 mins"
+            "time": "524 hrs 59 mins"
         },
         {
             "language": "Markdown",
-            "time": "20 hrs 15 mins"
+            "time": "32 hrs 52 mins"
+        },
+        {
+            "language": "Python",
+            "time": "2 hrs 37 mins"
         },
         {
             "language": "SQL",

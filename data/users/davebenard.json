@@ -1,27 +1,27 @@
 {
-    "total_time": "46 hrs 53 mins",
+    "total_time": "37 hrs 26 mins",
     "updated": true,
     "elo": 172,
     "languages": [
+        {
+            "language": "Bash",
+            "time": "3 hrs 4 mins"
+        },
         {
             "language": "EJS",
             "time": "4 hrs 18 mins"
         },
         {
-            "language": "Markdown",
-            "time": "13 hrs 54 mins"
+            "language": "JavaScript",
+            "time": "2 hrs 44 mins"
         },
         {
-            "language": "PHP",
-            "time": "6 hrs 34 mins"
+            "language": "Markdown",
+            "time": "10 hrs 2 mins"
         },
         {
             "language": "TypeScript",
-            "time": "11 hrs 9 mins"
-        },
-        {
-            "language": "Vue",
-            "time": "2 hrs 44 mins"
+            "time": "9 hrs 4 mins"
         },
         {
             "language": "Vue.js",

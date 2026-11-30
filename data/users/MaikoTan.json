@@ -1,15 +1,15 @@
 {
-    "total_time": "1,217 hrs 40 mins",
+    "total_time": "1,220 hrs 55 mins",
     "updated": true,
-    "elo": 1218,
+    "elo": 1221,
     "languages": [
         {
             "language": "Bash",
-            "time": "18 hrs 1 min"
+            "time": "18 hrs 43 mins"
         },
         {
             "language": "C++",
-            "time": "3 hrs 18 mins"
+            "time": "3 hrs 19 mins"
         },
         {
             "language": "Cuda",
@@ -25,7 +25,7 @@
         },
         {
             "language": "Go",
-            "time": "6 hrs 26 mins"
+            "time": "6 hrs 48 mins"
         },
         {
             "language": "HTML",
@@ -33,11 +33,11 @@
         },
         {
             "language": "JSON",
-            "time": "36 hrs 42 mins"
+            "time": "36 hrs 24 mins"
         },
         {
             "language": "JavaScript",
-            "time": "25 hrs 25 mins"
+            "time": "26 hrs 15 mins"
         },
         {
             "language": "Kotlin",
@@ -45,15 +45,15 @@
         },
         {
             "language": "Markdown",
-            "time": "78 hrs 28 mins"
+            "time": "82 hrs 14 mins"
         },
         {
             "language": "Nix",
-            "time": "90 hrs 54 mins"
+            "time": "87 hrs 42 mins"
         },
         {
             "language": "PHP",
-            "time": "5 hrs 17 mins"
+            "time": "5 hrs 2 mins"
         },
         {
             "language": "PowerShell",
@@ -61,7 +61,7 @@
         },
         {
             "language": "Python",
-            "time": "91 hrs 50 mins"
+            "time": "91 hrs 51 mins"
         },
         {
             "language": "Rust",
@@ -77,23 +77,23 @@
         },
         {
             "language": "Text",
-            "time": "2 hrs 32 mins"
+            "time": "2 hrs 45 mins"
         },
         {
             "language": "TypeScript",
-            "time": "190 hrs 7 mins"
+            "time": "190 hrs 39 mins"
         },
         {
             "language": "Vue",
-            "time": "392 hrs 24 mins"
+            "time": "405 hrs 25 mins"
         },
         {
             "language": "Vue.js",
-            "time": "149 hrs 40 mins"
+            "time": "137 hrs 55 mins"
         },
         {
             "language": "YAML",
-            "time": "30 hrs 44 mins"
+            "time": "30 hrs 1 min"
         }
     ]
 }

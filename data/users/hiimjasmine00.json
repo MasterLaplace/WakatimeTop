@@ -1,11 +1,15 @@
 {
-    "total_time": "12 hrs 8 mins",
-    "updated": false,
-    "elo": 227,
+    "total_time": "28 hrs 20 mins",
+    "updated": true,
+    "elo": 243,
     "languages": [
         {
+            "language": "C++",
+            "time": "23 hrs 26 mins"
+        },
+        {
             "language": "Zeek",
-            "time": "12 hrs 8 mins"
+            "time": "4 hrs 54 mins"
         }
     ]
 }

@@ -1,11 +1,15 @@
 {
-    "total_time": "4 hrs 58 mins",
+    "total_time": "12 hrs 45 mins",
     "updated": true,
-    "elo": 104,
+    "elo": 112,
     "languages": [
         {
+            "language": "Binary",
+            "time": "6 hrs 22 mins"
+        },
+        {
             "language": "C#",
-            "time": "4 hrs 58 mins"
+            "time": "6 hrs 23 mins"
         }
     ]
 }

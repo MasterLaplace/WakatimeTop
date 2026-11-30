@@ -1,7 +1,7 @@
 {
-    "total_time": "2,613 hrs 25 mins",
+    "total_time": "2,622 hrs 44 mins",
     "updated": true,
-    "elo": 2654,
+    "elo": 2663,
     "languages": [
         {
             "language": "Assembly",
@@ -9,7 +9,7 @@
         },
         {
             "language": "Bash",
-            "time": "74 hrs 58 mins"
+            "time": "75 hrs 8 mins"
         },
         {
             "language": "BibTeX",
@@ -41,7 +41,7 @@
         },
         {
             "language": "Groovy",
-            "time": "2 hrs 46 mins"
+            "time": "2 hrs 52 mins"
         },
         {
             "language": "HTML",
@@ -49,11 +49,11 @@
         },
         {
             "language": "JSON",
-            "time": "23 hrs 50 mins"
+            "time": "24 hrs 2 mins"
         },
         {
             "language": "Java",
-            "time": "84 hrs 44 mins"
+            "time": "85 hrs 36 mins"
         },
         {
             "language": "JavaScript",
@@ -61,7 +61,7 @@
         },
         {
             "language": "Lua",
-            "time": "7 hrs 27 mins"
+            "time": "7 hrs 31 mins"
         },
         {
             "language": "Makefile",
@@ -69,7 +69,7 @@
         },
         {
             "language": "Markdown",
-            "time": "118 hrs 43 mins"
+            "time": "120 hrs 15 mins"
         },
         {
             "language": "OCaml",
@@ -85,23 +85,23 @@
         },
         {
             "language": "Python",
-            "time": "833 hrs 39 mins"
+            "time": "836 hrs 16 mins"
         },
         {
             "language": "TeX",
-            "time": "1,139 hrs 28 mins"
+            "time": "1,141 hrs 47 mins"
         },
         {
             "language": "Text",
-            "time": "19 hrs"
+            "time": "19 hrs 40 mins"
         },
         {
             "language": "YAML",
-            "time": "96 hrs 50 mins"
+            "time": "97 hrs 31 mins"
         },
         {
             "language": "conf",
-            "time": "4 hrs 23 mins"
+            "time": "4 hrs 29 mins"
         }
     ]
 }
